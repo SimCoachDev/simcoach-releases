@@ -132,14 +132,27 @@ avec l'écran (×1,33 en 1440p, ×2 en 4K). Sur un écran ultrawide (3440×1440)
 le circuit, la radio de Jeff et le chrono visibles sur tous les onglets.
 
 **Télémétrie détaillée (ACC et LMU)** : Jeff lit aussi le débattement des suspensions, la charge et le
-carrossage de chaque pneu, la température à cœur, la position au classement ; sur LMU en plus l'appui aéro
-avant / arrière, les 3es éléments et la largeur exacte de la piste (sorties mesurées au centimètre).
+carrossage de chaque pneu, la température à cœur, la position au classement ; sur LMU en plus les 3es éléments
+et la largeur exacte de la piste (sorties mesurées au centimètre). LMU ne publie pas l'appui aéro ni la traînée
+(champs à zéro), et pas les charges des pneus sur certaines catégories (LMP2) : Jeff le sait et s'en passe.
 L'onglet SETUP montre le débattement utilisé et l'histogramme des amortisseurs (compression / détente,
 lente / rapide) ; l'ingénieur s'en sert pour les butées, la compression rapide et la plateforme.
 La vue « Châssis » ajoute le transfert de charge (l'avant pousse ou l'arrière est vif), la roue intérieure
 qui se déleste, le roulis et la plongée au freinage, l'essieu sur lequel l'ABS travaille, la glisse des
 pneus (LMU), les passages de rapports, l'adhérence de la piste et le vent : l'ingénieur en tire des
 réglages (barres, répartiteur, compression lente) et confirme ou non le sous-virage mesuré.
+
+**L'ingénieur (v0.44, onglet INGÉ)** : Jeff apprend sur tes tours propres l'**enveloppe G-G-V** de la voiture
+(ce qu'elle sait faire en freinage, en virage et en accélération, selon la vitesse) et te dit, virage par virage,
+quelle part tu en exploites : la marge est-elle au pilotage, ou la voiture est-elle la limite ? Il mesure le
+**gradient de sous-virage** en lent, moyen et rapide (mécanique ou aéro), la **courbe de tes pneus** (angle de
+dérive où ils donnent le plus, et le temps que tu passes au-delà), simule le **tour théorique** et dit ce que vaut
+1 % d'adhérence ou d'accélération sur ce circuit. Chaque verdict de setup alimente la **carte de sensibilité** de
+la voiture (ce que vaut un cran de chaque réglage) avec un vrai test statistique (intervalle de confiance).
+Télémétrie en voies empilées (zoom, curseur commun, tour A contre B, vitesse théorique) et **export MoTeC i2**.
+Sur ACC, les amortisseurs sont mesurés à la fréquence de la physique (~333 Hz).
+« Jeff, je suis à la limite ? », « Jeff, équilibre de la voiture », « Jeff, courbe des pneus »,
+« Jeff, tour théorique », « Jeff, carte de sensibilité ».
 
 **Passages de rapports (v0.34)** : Jeff compare la poussée de la voiture juste avant et juste après chaque
 montée de rapport, à fond et à la même vitesse. Si le rapport suivant pousse nettement plus fort, tu passes
@@ -181,6 +194,9 @@ sous-virage en sortie mesuré, sinon Jeff te dit que c'est le pilotage.
 | pas de briefing au box | pas de point complet au stand |
 | essais · qualif · course | change le mode de séance (normalement détecté tout seul) |
 | silence · tais-toi · chut · reprends | coupe / rétablit la radio |
+| sois plus dur · mode sergent · sois plus cool · mode ingénieur · caractère normal | le caractère de Jeff : comment il réagit quand tu refais la même erreur |
+| quel est ton caractère | le mode actuel |
+| c'est quoi le chantier · sur quoi je bosse | LE point à travailler maintenant, choisi par Jeff |
 | moins · encore moins · plus | règle la quantité de messages |
 | stop · arrête · ça suffit | coupe la phrase en cours |
 | oui · non · plus tard | réponse à ses questions |
@@ -197,7 +213,7 @@ sous-virage en sortie mesuré, sinon Jeff te dit que c'est le pilotage.
 ## Le tableau de bord
 
 La fenêtre SimCoach affiche le tableau de bord. Tu peux aussi l'ouvrir **sur ton téléphone** (même Wi-Fi) :
-l'adresse est affichée en bas à droite.
+l'adresse est affichée en bas à droite. La première fois, tape le **code à 4 chiffres** affiché sur le PC (onglet AFFICHAGE) : le téléphone est ensuite reconnu pendant 90 jours.
 
 | Onglet | Contenu |
 |---|---|
