@@ -232,6 +232,12 @@ l'adresse est affichée en bas à droite. La première fois, tape le **code à 4
 | **COMPARER** | tes courbes superposées à celles de la référence |
 | **AFFICHAGE** | affichage par-dessus le jeu, messages de Jeff à couper ou garder, **journal de Jeff**, assistant de configuration |
 
+**Affichage par-dessus le jeu** (onglet AFFICHAGE) : des encadrés à cocher et à placer à la souris. Pour le freinage,
+l'encadré **Freinage** compte les mètres jusqu'au point de freinage de ta référence, passe à l'orange à 100 m puis au
+rouge au point de freinage, montre ta pression de frein sur celle de la référence, puis le verdict du virage (frein,
+corde, gaz). L'encadré **Explication de Jeff** dessine le virage dont il parle : ton freinage, ta corde et ta remise
+des gaz face à la référence (la même carte s'affiche sous son message dans l'onglet LIVE).
+
 En bas de l'écran : *Point détaillé*, *Répéter*, *Objectif*, *Récap*, *Terminer la session* ; à la fin de la
 séance : *Nouvelle session*, *Ouvrir le débrief*, *Quitter*. Les informations importantes (connexion au jeu,
 nouvelles références IA, incidents, erreurs) apparaissent aussi en notification en bas à droite.
