@@ -58,7 +58,10 @@ circuit, puis commence à analyser dès le premier tour complet.
 - **Ingénieur de setup** (essais libres) : quand un problème se répète, Jeff t'appelle au box et écrit un fichier
   de réglages **Jeff_01, Jeff_02…** à côté de ton setup dans le jeu. Charge-le, fais quelques tours, et dis-lui
   si c'est mieux.
-- **Course** : rythme, régularité, carburant, pneus.
+- **Course** : rythme, régularité, carburant, pneus. Sur la grille ou au tour de formation, un briefing de départ ;
+  à la fin du premier tour, le verdict du départ. Le débrief ajoute les dépassements et le temps perdu dans le trafic.
+- **Effet des conseils** : après chaque consigne, Jeff regarde tes passages suivants. Il te dit quand elle a payé, et
+  les conseils qui ne te font jamais gagner de temps passent derrière les autres.
 - **Fin de séance** : le débrief complet s'ouvre dans ton navigateur (et dans l'onglet BILAN).
 
 ## Parler à Jeff
@@ -93,10 +96,13 @@ S'il parle, dis « Jeff » pour lui couper la parole, ou « stop » pour qu'il s
 | pourquoi · pourquoi j'ai fait un tête-à-queue · qu'est-ce qui s'est passé au virage 9 | l'explication de ta dernière erreur |
 | pneus · pressions | pressions et températures |
 | essence · carburant · conso | carburant, consommation, tours restants |
+| mon départ | ton dernier départ ou ta dernière relance : régime, patinage, réaction au vert, places au premier tour |
+| bilan de la course · mes dépassements | places, dépassements faits et subis (et où), temps perdu dans le trafic |
 | sorties | tes sorties de piste |
 | objectif · palier · mon niveau | ton niveau et le prochain objectif de chrono |
 | détail · point complet · débrief | le point complet |
 | récap · bilan | le récapitulatif de ce circuit |
+| est-ce que tes conseils marchent · bilan des conseils | les consignes que tu as appliquées et ce qu'elles t'ont fait gagner |
 | mes réglages · répartiteur · antipatinage | les réglages au volant lus dans le jeu |
 
 **Coaching**
@@ -236,6 +242,11 @@ Tout reste sur ton PC, dans `%LOCALAPPDATA%\SimCoach` : tes tours, records, enre
 références des IA, cartes de circuits, journal de setups et réglages (`config.json`). Rien n'est envoyé sur
 Internet (seules les voix « en ligne » transmettent le texte que Jeff prononce au service de synthèse vocale ;
 choisis « Tom » pour tout garder en local). Les mises à jour ne touchent jamais à tes données.
+
+**Sauvegarde** : chaque semaine, SimCoach copie tes données dans `Documents\SimCoach\Sauvegardes` (un fichier .zip,
+les 8 dernières sont gardées ; les enregistrements bruts de télémétrie n'y sont pas). Onglet **RÉGLAGES** :
+*Sauvegarder* maintenant, ou *Restaurer* une sauvegarde (faite au prochain lancement, après une copie de l'état
+actuel). Si tu changes de PC, copie ce dossier : ta clé d'IA sera à ressaisir (elle est chiffrée pour ton PC).
 
 ## Dépannage
 
