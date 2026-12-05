@@ -281,8 +281,9 @@ souris (bandes, formes, textes, numéro, motifs, images) et tu l'exportes dans l
 - **Textes** : *Courbure* pour un texte en arche ou en creux ; *Police → Importer une police…* (TTF, OTF, WOFF) pour
   ta propre typo, que Jeff peut aussi utiliser.
 - **Patrons** : Le Mans Ultimate est trouvé tout seul (dossier d'installation). Pour ACC, mets le patron (PSD ou PNG)
-  dans `data\livery\sources\acc`. La première ouverture d'un patron prend une dizaine de secondes. Bouton *Zones…* :
-  repère capot, toit et flancs (à la main ou par l'IA), pour que les formes suivent la voiture.
+  dans `data\livery\sources\acc`. La première ouverture d'un patron prend une dizaine de secondes. Les zones de la
+  carrosserie (capot avant, cockpit, capot arrière et leurs moitiés, flancs) sont repérées toutes seules sur le patron ;
+  bouton *Zones…* pour les voir, retourner l'avant ou les côtés, ou les placer à la main (ou par l'IA).
 - **Export** : LMU → `UserData\Liveries\customskin.tga` (+ carte des matières), puis dans le jeu *Équipe → Livrées →
   Appliquer à une nouvelle voiture* et *RELOAD*. ACC → `Documents\Assetto Corsa Competizione\Customs` (livrée + fiche
   voiture, choisis le modèle ACC dans l'onglet). Les fichiers remplacés sont d'abord copiés dans `data\livery\backups`.
