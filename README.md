@@ -230,6 +230,7 @@ l'adresse est affichée en bas à droite. La première fois, tape le **code à 4
 | **RYTHME** | régularité, tendance, carburant, stratégie |
 | **SETUP** | diagnostic de l'ingénieur, réglages proposés, essais de setups |
 | **COMPARER** | tes courbes superposées à celles de la référence |
+| **LIVRÉE** | atelier de livrées pour Le Mans Ultimate et ACC : Jeff dessine selon ta demande, tu retouches à la souris, export direct dans le jeu |
 | **AFFICHAGE** | affichage par-dessus le jeu, messages de Jeff à couper ou garder, **journal de Jeff**, assistant de configuration |
 
 **Affichage par-dessus le jeu** (onglet AFFICHAGE) : des encadrés à cocher et à placer à la souris. Pour le freinage,
@@ -241,6 +242,55 @@ des gaz face à la référence (la même carte s'affiche sous son message dans l
 En bas de l'écran : *Point détaillé*, *Répéter*, *Objectif*, *Récap*, *Terminer la session* ; à la fin de la
 séance : *Nouvelle session*, *Ouvrir le débrief*, *Quitter*. Les informations importantes (connexion au jeu,
 nouvelles références IA, incidents, erreurs) apparaissent aussi en notification en bas à droite.
+
+## Livrées (onglet LIVRÉE)
+
+Décris la livrée que tu veux, Jeff la dessine sur le patron de la voiture ; tu retouches ensuite chaque élément à la
+souris (bandes, formes, textes, numéro, motifs, images) et tu l'exportes dans le jeu.
+
+- **Ce qu'on peut demander** : des couleurs et un style (« bleu nuit et orange, bande centrale, années 70 »), une
+  ambiance ou un concept (« néon Tokyo », « tempête », « samouraï »), ou une livrée autour d'un **personnage**
+  (anime, jeu vidéo, film : livrée « itasha »). Jeff écrit d'abord sa direction artistique (palette, motifs,
+  composition), puis dessine. *Modifier* retouche la livrée ouverte, *Critique* lui fait regarder le rendu et corriger.
+- **3 idées** : trois propositions différentes pour la même demande (fidèle, audacieuse, épurée) ; tu choisis sur les
+  vignettes. **Peaufiner** (case à cocher) : après chaque création, Jeff relit son propre rendu et corrige ce qui
+  cloche. Activé d'office avec Claude ou un fournisseur en ligne ; avec un petit modèle local, c'est plus lent et moins utile.
+- **Personnages et logos** : Jeff ne sait pas dessiner un personnage, il place **ton image**. *Importer une image*
+  accepte PNG, JPG et WebP ; un fond uni est détouré tout seul. **Donne-lui son nom** (« Marin Kitagawa »,
+  « logo équipe ») : Jeff voit l'image, en tire la palette, et la met en grand sur les flancs, tournée vers l'avant,
+  avec un liseré d'autocollant. *Image de référence* joint une image d'inspiration sans la placer sur la voiture.
+- **Illustrations peintes par l'IA** (facultatif) : bouton *Peindre…*. La première fois, *Installer le peintre*
+  télécharge le peintre local (7 Go, une seule fois, dans `models\imagegen`) : le moteur
+  [stable-diffusion.cpp](https://github.com/leejet/stable-diffusion.cpp) (MIT, cartes NVIDIA, AMD et Intel) et le modèle
+  [Animagine XL 4.0](https://huggingface.co/cagliostrolab/animagine-xl-4.0) (CreativeML Open RAIL++-M), orienté
+  illustration et anime, qui connaît les personnages par leur nom. Chaque fichier est vérifié ; un téléchargement coupé
+  reprend où il s'était arrêté. Il faut une carte graphique de 6 Go au moins (8 Go et plus conseillés), et mieux vaut
+  peindre hors piste. Deux modes : **Libre** (Jeff peint ce que tu décris) ou **D'après une image** (il repart de ton
+  image, un fichier ou une de tes images, et la redessine en autocollant ; *Fidélité à l'image* règle s'il garde la
+  pose ou s'en inspire ; les couleurs de l'image restent, pour en changer passe en mode Libre). Jeff peut aussi peindre une mascotte ou un emblème qui manque à sa livrée
+  (2 au plus par demande). Si [Forge / Stable Diffusion WebUI](https://github.com/lllyasviel/stable-diffusion-webui-forge)
+  (lancé avec `--api`, port 7860) ou [ComfyUI](https://github.com/comfyanonymous/ComfyUI) (port 8188) tourne déjà sur ton
+  PC, SimCoach s'en sert sans rien installer (Forge sait aussi peindre d'après une image). Autre choix : une API d'images compatible OpenAI, dans
+  `config.json` → `"livery": {"image_gen": {"provider": "openai", "model": "gpt-image-1", "api_key": "…"}}` (facturée
+  par le fournisseur ; `"provider": "off"` coupe tout). Les illustrations arrivent détourées dans tes images.
+- **Autre voiture…** : copie la livrée sur une autre voiture (LMU ou ACC). Le dessin suit les zones (capot, toit,
+  flancs), même si elles portent un autre nom ; ce qui n'a pas d'équivalent est masqué, à replacer. Jeff peut ensuite
+  recaler ce qui dépasse.
+- **Partager** : la livrée, ses images et ses polices dans un seul fichier `.simlivree.json`, qu'un autre pilote SimCoach
+  ouvre avec *Ouvrir un fichier*.
+- **Textes** : *Courbure* pour un texte en arche ou en creux ; *Police → Importer une police…* (TTF, OTF, WOFF) pour
+  ta propre typo, que Jeff peut aussi utiliser.
+- **Patrons** : Le Mans Ultimate est trouvé tout seul (dossier d'installation). Pour ACC, mets le patron (PSD ou PNG)
+  dans `data\livery\sources\acc`. La première ouverture d'un patron prend une dizaine de secondes. Bouton *Zones…* :
+  repère capot, toit et flancs (à la main ou par l'IA), pour que les formes suivent la voiture.
+- **Export** : LMU → `UserData\Liveries\customskin.tga` (+ carte des matières), puis dans le jeu *Équipe → Livrées →
+  Appliquer à une nouvelle voiture* et *RELOAD*. ACC → `Documents\Assetto Corsa Competizione\Customs` (livrée + fiche
+  voiture, choisis le modèle ACC dans l'onglet). Les fichiers remplacés sont d'abord copiés dans `data\livery\backups`.
+- **À la voix** : « Jeff, fais-moi une livrée rouge et noire avec des flammes » ; il prévient quand elle est prête.
+- Une IA est nécessaire pour que Jeff dessine (voir *IA* plus bas) ; **Claude** donne de bien meilleures livrées que
+  les petits modèles locaux, surtout pour les personnages. Sans IA, l'éditeur marche à la main.
+- Réglages facultatifs dans `config.json`, rubrique `livery` : `lmu_dir` (dossier de LMU s'il n'est pas trouvé),
+  `acc_customs` (dossier Customs d'ACC), `image_gen` (générateur d'illustrations, voir plus haut).
 
 ## Tes données
 
