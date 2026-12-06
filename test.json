@@ -1,12 +1,12 @@
 {
-  "version": "0.48.7-test.202612062006",
+  "version": "0.48.8-test.202612062102",
   "channel": "test",
-  "date": "2026-12-06 20:06",
+  "date": "2026-12-06 21:02",
   "min_launcher": 1,
   "components": [
     {
       "id": "programme",
-      "version": "0.48.7-test.202612062006",
+      "version": "0.48.8-test.202612062102",
       "when": "always",
       "dest": "app/{version}",
       "kind": "packs",
@@ -2863,9 +2863,9 @@
         },
         {
           "path": "SimCoachApp.exe",
-          "sha256": "896ee303db3c821b5185b704568eb6b32800d53c582facee604b37576b6b8e5c",
+          "sha256": "2b4dbb1ef38401c7705eb8a8ae56220d35f07039b339aed4882793cd233b390b",
           "size": 6240768,
-          "pack": "fenetre-8a1c80297af7"
+          "pack": "fenetre-7880fe815d44"
         },
         {
           "path": "_internal/hf_xet/hf_xet.pyd",
@@ -3157,9 +3157,9 @@
         },
         {
           "path": "SimCoach.exe",
-          "sha256": "8381c178f3c571f4339282df910f733b0c4e607c89d4cf7b1dfc25ce4ddfe3a2",
-          "size": 21669108,
-          "pack": "moteur-e9bfedb36c5c"
+          "sha256": "6158f88ca2fc447558f3220973a0b6fa5ba1d6a829f27b13d46eb196f4bec14b",
+          "size": 21678765,
+          "pack": "moteur-755354be5460"
         },
         {
           "path": "_internal/numpy-2.5.5.dist-info/DELVEWHEEL",
@@ -6043,9 +6043,9 @@
         },
         {
           "path": "_internal/base_library.zip",
-          "sha256": "e236e264db94e18df8739a4a07789f10bf06a30d7db5560a2cf89dabe8c5e99b",
+          "sha256": "0b54fda5a04f88bfea434c990ff30d6aa724e2a62f0b133a629c7ca16b393b25",
           "size": 1396401,
-          "pack": "stdlib-3435ac4e609d"
+          "pack": "stdlib-700e234f4a72"
         },
         {
           "path": "_internal/tokenizers-0.23.3.dist-info/INSTALLER",
@@ -6280,10 +6280,10 @@
           "sha256": "d2486eb5123e599a7ce2d70d3c6807207e772d7c9f595ff03d9a785c3484f47f",
           "size": 3186069
         },
-        "fenetre-8a1c80297af7": {
-          "url": "https://github.com/SimCoachDev/simcoach-releases/releases/download/v0.48.7-test.202612062006/SimCoach-pack-fenetre-8a1c80297af7.zip",
-          "sha256": "3f8b861b825b85842fc63f792d243e2697dd1bdb133b94bd604a4778ec79b6d2",
-          "size": 2083446
+        "fenetre-7880fe815d44": {
+          "url": "https://github.com/SimCoachDev/simcoach-releases/releases/download/v0.48.8-test.202612062102/SimCoach-pack-fenetre-7880fe815d44.zip",
+          "sha256": "3a671920ae56664ff7dc5a1cce1e8e1375233f2bc536299afba11be9bf5f9f5c",
+          "size": 2083449
         },
         "hf_xet-349c21985ac2": {
           "url": "https://github.com/SimCoachDev/simcoach-releases/releases/download/v0.28.0-test.202611201821/SimCoach-pack-hf_xet-349c21985ac2.zip",
@@ -6295,10 +6295,10 @@
           "sha256": "a90293e35d8f25c39a5011c7f93dd2ae126ddc7e52a7233ef3df0abe34a1c46c",
           "size": 28306105
         },
-        "moteur-e9bfedb36c5c": {
-          "url": "https://github.com/SimCoachDev/simcoach-releases/releases/download/v0.48.7-test.202612062006/SimCoach-pack-moteur-e9bfedb36c5c.zip",
-          "sha256": "d0f08989d0b4f608c6809fdafd308e1c2237de657a5c921ca3733a2c84d617dd",
-          "size": 21204001
+        "moteur-755354be5460": {
+          "url": "https://github.com/SimCoachDev/simcoach-releases/releases/download/v0.48.8-test.202612062102/SimCoach-pack-moteur-755354be5460.zip",
+          "sha256": "25f28226b179b4cfbb2013f2f6a6ee76ec7eff0f97b152fd3135f114cc71ac39",
+          "size": 21213060
         },
         "numpy-b5c42363a735": {
           "url": "https://github.com/SimCoachDev/simcoach-releases/releases/download/v0.28.0-test.202611201821/SimCoach-pack-numpy-b5c42363a735.zip",
@@ -6330,10 +6330,10 @@
           "sha256": "57b0f59a91e4260b656797a43bdb8f6b21f51656658886e7097f59bec11ca0c7",
           "size": 1006819
         },
-        "stdlib-3435ac4e609d": {
-          "url": "https://github.com/SimCoachDev/simcoach-releases/releases/download/v0.48.7-test.202612062006/SimCoach-pack-stdlib-3435ac4e609d.zip",
-          "sha256": "22554b411256a8dae9b804df9a1c71c913fb8c1571b0b7ebce8fe274f8a61d63",
-          "size": 425137
+        "stdlib-700e234f4a72": {
+          "url": "https://github.com/SimCoachDev/simcoach-releases/releases/download/v0.48.8-test.202612062102/SimCoach-pack-stdlib-700e234f4a72.zip",
+          "sha256": "16c848ebff0dbc484766d7a5f3efefd15bfd3959550ceea66dda08aca3c9e272",
+          "size": 427363
         },
         "tokenizers-38f70a90e9b0": {
           "url": "https://github.com/SimCoachDev/simcoach-releases/releases/download/v0.28.0-test.202611201821/SimCoach-pack-tokenizers-38f70a90e9b0.zip",
