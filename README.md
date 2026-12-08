@@ -219,7 +219,7 @@ sous-virage en sortie mesuré, sinon Jeff te dit que c'est le pilotage.
 ## Le tableau de bord
 
 La fenêtre SimCoach affiche le tableau de bord. Tu peux aussi l'ouvrir **sur ton téléphone** (même Wi-Fi) :
-l'adresse est affichée en bas à droite. La première fois, tape le **code à 4 chiffres** affiché sur le PC (onglet AFFICHAGE) : le téléphone est ensuite reconnu pendant 90 jours.
+l'adresse est affichée en bas à droite. La première fois, tape le **code à 6 chiffres** affiché sur le PC (onglet AFFICHAGE) : le téléphone est ensuite reconnu pendant 90 jours.
 
 | Onglet | Contenu |
 |---|---|
@@ -296,9 +296,21 @@ souris (bandes, formes, textes, numéro, motifs, images) et tu l'exportes dans l
 ## Tes données
 
 Tout reste sur ton PC, dans `%LOCALAPPDATA%\SimCoach` : tes tours, records, enregistrements de séances,
-références des IA, cartes de circuits, journal de setups et réglages (`config.json`). Rien n'est envoyé sur
-Internet (seules les voix « en ligne » transmettent le texte que Jeff prononce au service de synthèse vocale ;
-choisis « Tom » pour tout garder en local). Les mises à jour ne touchent jamais à tes données.
+références des IA, cartes de circuits, journal de setups et réglages (`config.json`). Les mises à jour ne
+touchent jamais à tes données.
+
+**Ce qui passe par Internet**, et seulement ça :
+- les **mises à jour** (le lanceur lit la fiche de version et télécharge les fichiers) ;
+- les **voix « en ligne »** : le texte que Jeff prononce part au service de synthèse vocale (choisis « Tom » pour
+  tout garder en local) ;
+- les **références** (dépôts GitHub publics) : les tours de la communauté, que SimCoach te propose avant de les
+  télécharger, et pour ACC des setups publics de ta voiture, téléchargés tout seuls une fois par semaine ; rien
+  de toi n'est envoyé ;
+- **ce que tu choisis de partager**, après confirmation à chaque fois : ton meilleur tour en fin de séance, un
+  setup, un rapport de problème (sans clé ni mot de passe) ;
+- l'**IA en ligne**, si tu en as réglé une : tes questions et le résumé de la séance partent chez ce fournisseur.
+
+Jamais ta voix (sauf si tu choisis toi-même une transcription en ligne dans `config.json`), ni tes fichiers.
 
 **Sauvegarde** : chaque semaine, SimCoach copie tes données dans `Documents\SimCoach\Sauvegardes` (un fichier .zip,
 les 8 dernières sont gardées ; les enregistrements bruts de télémétrie n'y sont pas). Onglet **RÉGLAGES** :
