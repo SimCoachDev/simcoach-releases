@@ -96,6 +96,7 @@ S'il parle, dis « Jeff » pour lui couper la parole, ou « stop » pour qu'il s
 | pourquoi · pourquoi j'ai fait un tête-à-queue · qu'est-ce qui s'est passé au virage 9 | l'explication de ta dernière erreur |
 | pneus · pressions | pressions et températures |
 | essence · carburant · conso | carburant, consommation, tours restants |
+| stratégie · fenêtre d'arrêt | position, carburant, et le plan pneus et arrêts conseillé (avec l'écart sur le suivant) |
 | mon départ | ton dernier départ ou ta dernière relance : régime, patinage, réaction au vert, places au premier tour |
 | bilan de la course · mes dépassements | places, dépassements faits et subis (et où), temps perdu dans le trafic |
 | sorties | tes sorties de piste |
@@ -120,6 +121,12 @@ S'il parle, dis « Jeff » pour lui couper la parole, ou « stop » pour qu'il s
 Exemples : « Jeff, **l'arrière bloque au freinage virage 5** », « Jeff, **la voiture glisse à l'accélération au virage 3** »,
 « Jeff, **ça sous-vire en entrée** », « Jeff, **ça patine en sortie** ».
 
+**Ressenti guidé** : une fois par relais en essais (ou quand tu dis « Jeff, **mon ressenti** »), Jeff pose la
+question avec les réponses dedans : « ça va, elle sous-vire, elle survire, elle est instable au freinage, ou elle
+patine ? ». Réponds d'un mot, **sans dire son nom**. S'il y a un problème, il demande où (entrée, milieu, sortie,
+partout) puis la gravité (**léger, moyen, fort**) : plus c'est fort, plus vite il te croit. « passe » ou « plus tard »
+l'arrêtent. Pour ne plus être interrogé : `"ask_feel": false` dans `setup.engineer` de `config.json`.
+
 **Réglages (essais libres)**
 
 | Tu dis « Jeff, … » | Effet |
@@ -132,6 +139,17 @@ Exemples : « Jeff, **l'arrière bloque au freinage virage 5** », « Jeff, **la
 | charge le setup · donne-moi le setup (même pas fini) | il écrit le setup tout de suite avec ce qu'il sait déjà, même après un ou deux tours |
 | mieux · pareil · moins bien | ton avis après quelques tours avec un nouveau setup |
 | la voiture · le vibreur | ta réponse quand il demande la cause d'un incident |
+| séance de développement · développement guidé | il règle la voiture un sujet à la fois : pressions, plateforme, ressorts, barres, géométrie, freins, différentiel, amortisseurs, aéro (un sujet sans besoin est sauté) |
+| arrête le développement · où on en est du développement | pause (la progression est gardée pour cette voiture sur ce circuit), ou le point |
+
+Le **journal de l'essai** (onglet SETUP, bouton sous « Historique ») montre chaque setup essayé pendant la séance :
+ce qui a changé, pourquoi, ton ressenti, le chrono avant et après, le verdict.
+
+**Stratégie pneus et arrêts (course)** : chaque tour propre, en essais comme en course, apprend à Jeff l'usure de
+la gomme montée (LMU : son nom ; ACC : sec ou pluie). En course, il calcule tous les plans d'arrêts possibles
+(carburant ou énergie, usure, temps au stand) et annonce le meilleur ; l'onglet RYTHME montre les trois premiers.
+La voie des stands est mesurée à ton premier arrêt. Gommes différentes imposées, arrêts obligatoires : section
+`strategy` de `config.json`.
 
 **L'application s'adapte à ton écran** : elle est dessinée pour 1920×1080 en plein écran et grandit
 avec l'écran (×1,33 en 1440p, ×2 en 4K). Sur un écran ultrawide (3440×1440), un rail fixe à droite garde
@@ -148,7 +166,7 @@ qui se déleste, le roulis et la plongée au freinage, l'essieu sur lequel l'ABS
 pneus (LMU), les passages de rapports, l'adhérence de la piste et le vent : l'ingénieur en tire des
 réglages (barres, répartiteur, compression lente) et confirme ou non le sous-virage mesuré.
 
-**L'ingénieur (v0.44, onglet INGÉ)** : Jeff apprend sur tes tours propres l'**enveloppe G-G-V** de la voiture
+**L'ingénieur (v0.44, onglet INGÉNIEUR)** : Jeff apprend sur tes tours propres l'**enveloppe G-G-V** de la voiture
 (ce qu'elle sait faire en freinage, en virage et en accélération, selon la vitesse) et te dit, virage par virage,
 quelle part tu en exploites : la marge est-elle au pilotage, ou la voiture est-elle la limite ? Il mesure le
 **gradient de sous-virage** en lent, moyen et rapide (mécanique ou aéro), la **courbe de tes pneus** (angle de
@@ -167,9 +185,9 @@ Il repère aussi le rupteur au même endroit tour après tour et les rétrograda
 publie le régime maxi : ACC, LMU). Une consigne à la radio tous les 3 tours (`coach.shifting_every_laps`),
 le détail dans le débrief (section « Passages de rapports »).
 
-**Comparer tes tours (onglet TARGET)**
+**Comparer tes tours (onglet MES TOURS)**
 
-Tu essaies une autre trajectoire ou un autre freinage ? L'onglet TARGET montre deux tours côte à côte
+Tu essaies une autre trajectoire ou un autre freinage ? L'onglet MES TOURS montre deux tours côte à côte
 (par défaut ton dernier tour contre ton meilleur) : les deux trajectoires sur le circuit, les points de
 freinage, la vitesse à la corde, et sur le tour B, en vert là où tu gagnes du temps et en rouge là où tu
 en perds. Choisis les tours et la zone (tour, secteur, virage) en haut de l'onglet.
@@ -211,8 +229,8 @@ sous-virage en sortie mesuré, sinon Jeff te dit que c'est le pilotage.
 
 | Tu dis « Jeff, … » | Effet |
 |---|---|
-| onglet tour · onglet virages · onglet cible · rythme · onglet setup · onglet comparer · affichage | change d'onglet |
-| affichage normal · onglet live | retour à l'écran principal |
+| onglet tour · onglet virages · onglet mes tours · rythme · onglet setup · onglet référence · onglet ingénieur · affichage | change d'onglet |
+| affichage normal · onglet direct | retour à l'écran principal |
 | affichage bandeau · affichage module · affichage coaching · coupe l'affichage | affichage par-dessus le jeu (jeu en plein écran fenêtré) |
 | assigne un bouton | apprend un bouton du volant pour changer d'onglet |
 
@@ -221,23 +239,34 @@ sous-virage en sortie mesuré, sinon Jeff te dit que c'est le pilotage.
 La fenêtre SimCoach affiche le tableau de bord. Tu peux aussi l'ouvrir **sur ton téléphone** (même Wi-Fi) :
 l'adresse est affichée en bas à droite. La première fois, tape le **code à 6 chiffres** affiché sur le PC (onglet AFFICHAGE) : le téléphone est ensuite reconnu pendant 90 jours.
 
-| Onglet | Contenu |
-|---|---|
-| **LIVE** | delta en direct, tour en cours, derniers tours, pneus, freins, carburant, dernier message de Jeff |
-| **TOUR** | ton tour comparé à la référence (vitesse, frein, gaz) |
-| **VIRAGES** | chaque virage : écart, type, consigne, vibreurs |
-| **TARGET** | carte du circuit colorée selon le temps perdu ou gagné, objectifs de chrono |
-| **RYTHME** | régularité, tendance, carburant, stratégie |
-| **SETUP** | diagnostic de l'ingénieur, réglages proposés, essais de setups |
-| **COMPARER** | tes courbes superposées à celles de la référence |
-| **LIVRÉE** | atelier de livrées pour Le Mans Ultimate et ACC : Jeff dessine selon ta demande, tu retouches à la souris, export direct dans le jeu |
-| **AFFICHAGE** | affichage par-dessus le jeu, messages de Jeff à couper ou garder, **journal de Jeff**, assistant de configuration |
+Les onglets sont rangés en **quatre espaces** (0.53). L'espace ouvert montre ses onglets ; un clic sur un autre espace
+rouvre le dernier onglet que tu y as regardé.
+
+| Espace | Onglet | Contenu |
+|---|---|---|
+| **EN PISTE** | **DIRECT** | delta en direct, tour en cours, derniers tours, pneus, freins, carburant, dernier message de Jeff |
+| | **TOUR** | ton tour comparé à la référence (vitesse, frein, gaz) |
+| | **RYTHME** | régularité, tendance, carburant, stratégie |
+| **ANALYSE** | **VIRAGES** | chaque virage : écart, type, consigne, vibreurs |
+| | **MES TOURS** | deux de tes tours comparés zone par zone, carte du circuit colorée selon le temps perdu ou gagné |
+| | **RÉFÉRENCE** | ton meilleur tour contre la référence (communauté, IA, ton record), courbes superposées |
+| | **PROGRÈS** | tes séances passées : record, erreurs qui reviennent |
+| **VOITURE** | **SETUP** | diagnostic de l'ingénieur, réglages proposés, essais de setups |
+| | **INGÉNIEUR** | enveloppe G-G, pneus, équilibre, tour théorique, télémétrie |
+| | **LIVRÉE** | atelier de livrées pour Le Mans Ultimate et ACC : Jeff dessine selon ta demande, tu retouches à la souris, export direct dans le jeu |
+| **RÉGLAGES** | **GÉNÉRAL** | Jeff (voix, micro, IA), mode de séance, apparence (thème clair, couleurs daltonien, taille du texte), sauvegarde, **Mes données** |
+| | **AFFICHAGE** | affichage par-dessus le jeu, messages de Jeff à couper ou garder, **journal de Jeff**, assistant de configuration |
+
+**Mes données** (RÉGLAGES → GÉNÉRAL) : la place prise par chaque type de fichier (enregistrements, livrées, séances,
+journaux…) et un nettoyage sans risque : garder les enregistrements récents, les dernières sauvegardes de livrées,
+les derniers journaux, supprimer les séances de démonstration. Records, références, cartes et profils ne sont jamais
+touchés ; la séance en cours non plus.
 
 **Affichage par-dessus le jeu** (onglet AFFICHAGE) : des encadrés à cocher et à placer à la souris. Pour le freinage,
 l'encadré **Freinage** compte les mètres jusqu'au point de freinage de ta référence, passe à l'orange à 100 m puis au
 rouge au point de freinage, montre ta pression de frein sur celle de la référence, puis le verdict du virage (frein,
 corde, gaz). L'encadré **Explication de Jeff** dessine le virage dont il parle : ton freinage, ta corde et ta remise
-des gaz face à la référence (la même carte s'affiche sous son message dans l'onglet LIVE).
+des gaz face à la référence (la même carte s'affiche sous son message dans l'onglet DIRECT).
 
 En bas de l'écran : *Point détaillé*, *Répéter*, *Objectif*, *Récap*, *Terminer la session* ; à la fin de la
 séance : *Nouvelle session*, *Ouvrir le débrief*, *Quitter*. Les informations importantes (connexion au jeu,
