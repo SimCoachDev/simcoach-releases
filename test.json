@@ -1,12 +1,12 @@
 {
-  "version": "0.54.0-test.202612122138",
+  "version": "0.55.1-test.202612122317",
   "channel": "test",
-  "date": "2026-12-12 21:38",
+  "date": "2026-12-12 23:17",
   "min_launcher": 1,
   "components": [
     {
       "id": "programme",
-      "version": "0.54.0-test.202612122138",
+      "version": "0.55.1-test.202612122317",
       "when": "always",
       "dest": "app/{version}",
       "kind": "packs",
@@ -1767,1105 +1767,883 @@
           "path": "LICENSE.txt",
           "sha256": "864c753c1ef20d7dde6972baac7ae5fab5ff9b0dddb5767aab264c930a120ccd",
           "size": 1493,
-          "pack": "divers-bd6b6f41954e"
+          "pack": "divers-d002aa08cd0a"
         },
         {
           "path": "_internal/aiohttp-3.14.5.dist-info/INSTALLER",
           "sha256": "ceebae7b8927a3227e5303cf5e0f1f7b34bb542ad7250ac03fbcde36ec2f1508",
           "size": 4,
-          "pack": "divers-bd6b6f41954e"
+          "pack": "divers-d002aa08cd0a"
         },
         {
           "path": "_internal/aiohttp-3.14.5.dist-info/METADATA",
           "sha256": "063c418f586e6e668be019ff7b8cc98ee08e7f836ef205686275c7bd1a6099d7",
           "size": 8534,
-          "pack": "divers-bd6b6f41954e"
+          "pack": "divers-d002aa08cd0a"
         },
         {
           "path": "_internal/aiohttp-3.14.5.dist-info/RECORD",
           "sha256": "c208c9f8dfe9ffed92f67f01c0a90ea8e993d4548f9e8f6b615074293f66d162",
           "size": 8897,
-          "pack": "divers-bd6b6f41954e"
+          "pack": "divers-d002aa08cd0a"
         },
         {
           "path": "_internal/aiohttp-3.14.5.dist-info/WHEEL",
           "sha256": "f8868e546779e082b2f4ef1acdce705bd9cc24829ee8add213946b7906f8242d",
           "size": 101,
-          "pack": "divers-bd6b6f41954e"
+          "pack": "divers-d002aa08cd0a"
         },
         {
           "path": "_internal/aiohttp-3.14.5.dist-info/licenses/LICENSE.txt",
           "sha256": "2e4be5fc6c4c72a466fcb665d726e049a6891981fe536c4f04b6366749461d23",
           "size": 11313,
-          "pack": "divers-bd6b6f41954e"
+          "pack": "divers-d002aa08cd0a"
         },
         {
           "path": "_internal/aiohttp-3.14.5.dist-info/licenses/vendor/llhttp/LICENSE",
           "sha256": "628168d68bb5a8a17e0bbefb3bd74e326e1edc20583d76f52f457c82c921867d",
           "size": 1069,
-          "pack": "divers-bd6b6f41954e"
+          "pack": "divers-d002aa08cd0a"
         },
         {
           "path": "_internal/aiohttp-3.14.5.dist-info/top_level.txt",
           "sha256": "8aff8921a69c99397e852868dd09a985c2a76d1458c75b2de3bca3cffd7bf11a",
           "size": 8,
-          "pack": "divers-bd6b6f41954e"
+          "pack": "divers-d002aa08cd0a"
         },
         {
           "path": "_internal/aiohttp/_http_parser.cp314-win_amd64.pyd",
           "sha256": "89796be8a989f37851f9e025508b8d294a3b4947b8a822615b7d82e513e98986",
           "size": 308736,
-          "pack": "divers-bd6b6f41954e"
+          "pack": "divers-d002aa08cd0a"
         },
         {
           "path": "_internal/aiohttp/_http_writer.cp314-win_amd64.pyd",
           "sha256": "eef0db0ea9e2293a3557cdd8170b8708bdd39a4e4af91fec3cc73040c34c6123",
           "size": 44544,
-          "pack": "divers-bd6b6f41954e"
+          "pack": "divers-d002aa08cd0a"
         },
         {
           "path": "_internal/aiohttp/_websocket/mask.cp314-win_amd64.pyd",
           "sha256": "03aa540df5b5ab6bd3b1a1b57970e3a977bdc6b8a8df36e926a2d5de5c1a88e5",
           "size": 34816,
-          "pack": "divers-bd6b6f41954e"
+          "pack": "divers-d002aa08cd0a"
         },
         {
           "path": "_internal/aiohttp/_websocket/reader_c.cp314-win_amd64.pyd",
           "sha256": "e3874f8070fd4d5471136f2de484d17d23319f279d9b9094c38c649d1edf84e2",
           "size": 154624,
-          "pack": "divers-bd6b6f41954e"
+          "pack": "divers-d002aa08cd0a"
         },
         {
           "path": "_internal/anthropic/_vendor/httpx_aiohttp/LICENSE",
           "sha256": "154759c1e9eb58e42643ee43ec59d556def4d1d702d911a484c469e02f85dd5d",
           "size": 1493,
-          "pack": "divers-bd6b6f41954e"
+          "pack": "divers-d002aa08cd0a"
         },
         {
           "path": "_internal/anthropic/_vendor/httpx_aiohttp/NOTICE.md",
           "sha256": "a29280d1b6faff7efde405e9aa16ba2fda80f22b0a80289ed61d8bf09afbd88f",
           "size": 2237,
-          "pack": "divers-bd6b6f41954e"
+          "pack": "divers-d002aa08cd0a"
         },
         {
           "path": "_internal/anthropic/lib/.keep",
           "sha256": "27c92443a5eeb933bbb52ba455019d3791577a01bd6d2575654c5081aff62f53",
           "size": 172,
-          "pack": "divers-bd6b6f41954e"
+          "pack": "divers-d002aa08cd0a"
         },
         {
           "path": "_internal/anthropic/lib/foundry.md",
           "sha256": "861eec19855644e15e8bd1575daeb2530fc4beebfab7dc5f4cd2fd39458da0d0",
           "size": 2700,
-          "pack": "divers-bd6b6f41954e"
+          "pack": "divers-d002aa08cd0a"
         },
         {
           "path": "_internal/anthropic/lib/google_cloud/README.md",
           "sha256": "531f04d37f7c42bc92aba65ef927c5f6c198d7bbeac2b7d322316da94ea11714",
           "size": 5265,
-          "pack": "divers-bd6b6f41954e"
+          "pack": "divers-d002aa08cd0a"
         },
         {
           "path": "_internal/anthropic/py.typed",
           "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
           "size": 0,
-          "pack": "divers-bd6b6f41954e"
+          "pack": "divers-d002aa08cd0a"
         },
         {
           "path": "_internal/attrs-26.1.0.dist-info/INSTALLER",
           "sha256": "ceebae7b8927a3227e5303cf5e0f1f7b34bb542ad7250ac03fbcde36ec2f1508",
           "size": 4,
-          "pack": "divers-bd6b6f41954e"
+          "pack": "divers-d002aa08cd0a"
         },
         {
           "path": "_internal/attrs-26.1.0.dist-info/METADATA",
           "sha256": "4cd40e690f23bf37cbcad34efd6758e062df1df07c86833f7e3ce95bf1fa38cc",
           "size": 8754,
-          "pack": "divers-bd6b6f41954e"
+          "pack": "divers-d002aa08cd0a"
         },
         {
           "path": "_internal/attrs-26.1.0.dist-info/RECORD",
           "sha256": "3cc123d895d29f6371d82bc6743c0dea82c79123d9421837517c6b6777345a77",
           "size": 3556,
-          "pack": "divers-bd6b6f41954e"
+          "pack": "divers-d002aa08cd0a"
         },
         {
           "path": "_internal/attrs-26.1.0.dist-info/WHEEL",
           "sha256": "41c708c5adba6e097513ab8ccb9f1d7865a2fb469e22491a9e01dcc64da459fc",
           "size": 87,
-          "pack": "divers-bd6b6f41954e"
+          "pack": "divers-d002aa08cd0a"
         },
         {
           "path": "_internal/attrs-26.1.0.dist-info/licenses/LICENSE",
           "sha256": "882115c95dfc2af1eeb6714f8ec6d5cbcabf667caff8729f42420da63f714e9f",
           "size": 1109,
-          "pack": "divers-bd6b6f41954e"
+          "pack": "divers-d002aa08cd0a"
         },
         {
           "path": "_internal/certifi/cacert.pem",
           "sha256": "bb92c6ac31c92f4f553bffd6bf093db02c858c23e111b0b4df9bafa3fdbe00d1",
           "size": 223646,
-          "pack": "divers-bd6b6f41954e"
+          "pack": "divers-d002aa08cd0a"
         },
         {
           "path": "_internal/certifi/py.typed",
           "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
           "size": 0,
-          "pack": "divers-bd6b6f41954e"
+          "pack": "divers-d002aa08cd0a"
         },
         {
           "path": "_internal/charset_normalizer/cd.cp314-win_amd64.pyd",
           "sha256": "8ce062b754e1353dec99501732dc1c8a035e1d2cd7b80d99018f5c642b71f959",
           "size": 121856,
-          "pack": "divers-bd6b6f41954e"
+          "pack": "divers-d002aa08cd0a"
         },
         {
           "path": "_internal/charset_normalizer/md.cp314-win_amd64.pyd",
           "sha256": "c900c85bf56d94e801f4596e790eef8274530443848ba943aa9df93a0702f8a8",
           "size": 216576,
-          "pack": "divers-bd6b6f41954e"
+          "pack": "divers-d002aa08cd0a"
         },
         {
           "path": "_internal/click-8.5.1.dist-info/INSTALLER",
           "sha256": "ceebae7b8927a3227e5303cf5e0f1f7b34bb542ad7250ac03fbcde36ec2f1508",
           "size": 4,
-          "pack": "divers-bd6b6f41954e"
+          "pack": "divers-d002aa08cd0a"
         },
         {
           "path": "_internal/click-8.5.1.dist-info/METADATA",
           "sha256": "63d23e734a4c63191d956c85a399291729141377c9af847dcd2b4b450e0b81cc",
           "size": 2567,
-          "pack": "divers-bd6b6f41954e"
+          "pack": "divers-d002aa08cd0a"
         },
         {
           "path": "_internal/click-8.5.1.dist-info/RECORD",
           "sha256": "3edb7ad6a26e181f57ab170c6bb0c7dc2474471470e8f08794c7fe390d275c79",
           "size": 2534,
-          "pack": "divers-bd6b6f41954e"
+          "pack": "divers-d002aa08cd0a"
         },
         {
           "path": "_internal/click-8.5.1.dist-info/WHEEL",
           "sha256": "1b68144734c4b66791f27add5d425f3620775585718a03d0f9b110ba3a4d88db",
           "size": 82,
-          "pack": "divers-bd6b6f41954e"
+          "pack": "divers-d002aa08cd0a"
         },
         {
           "path": "_internal/click-8.5.1.dist-info/licenses/LICENSE.txt",
           "sha256": "9a8ad106a394e853bfe21f42f4e72d592819a22805d991b5f3275029292b658d",
           "size": 1475,
-          "pack": "divers-bd6b6f41954e"
+          "pack": "divers-d002aa08cd0a"
         },
         {
           "path": "_internal/duckdb-2.0.1.dist-info/INSTALLER",
           "sha256": "ceebae7b8927a3227e5303cf5e0f1f7b34bb542ad7250ac03fbcde36ec2f1508",
           "size": 4,
-          "pack": "divers-bd6b6f41954e"
+          "pack": "divers-d002aa08cd0a"
         },
         {
           "path": "_internal/duckdb-2.0.1.dist-info/METADATA",
           "sha256": "9f534ce88d9fa6ef2fd6b43e1c6cf3e79f9dc1f170a3af555dead8099a1bd8e3",
           "size": 4147,
-          "pack": "divers-bd6b6f41954e"
+          "pack": "divers-d002aa08cd0a"
         },
         {
           "path": "_internal/duckdb-2.0.1.dist-info/RECORD",
           "sha256": "146d7a26823a338b8cd0395512e0fe931b49d6d62cbbfcb8cebad460e32e1157",
           "size": 9436,
-          "pack": "divers-bd6b6f41954e"
+          "pack": "divers-d002aa08cd0a"
         },
         {
           "path": "_internal/duckdb-2.0.1.dist-info/REQUESTED",
           "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
           "size": 0,
-          "pack": "divers-bd6b6f41954e"
+          "pack": "divers-d002aa08cd0a"
         },
         {
           "path": "_internal/duckdb-2.0.1.dist-info/WHEEL",
           "sha256": "f3f55188d41b28ee72e5e00e7fc7b58fae30e539ac65c432bd78ea41f20a1cde",
           "size": 104,
-          "pack": "divers-bd6b6f41954e"
+          "pack": "divers-d002aa08cd0a"
         },
         {
           "path": "_internal/duckdb-2.0.1.dist-info/licenses/LICENSE",
           "sha256": "c8dd1b346eacc9c7334e2b8881b2a795d6b942c71e05e25c209696e3c7483931",
           "size": 1079,
-          "pack": "divers-bd6b6f41954e"
+          "pack": "divers-d002aa08cd0a"
         },
         {
           "path": "_internal/duckdb/__init__.py",
           "sha256": "dd80f134938c324df7185abe9570c6193a9e5da0e172ef952148f6d6a69e3058",
           "size": 9594,
-          "pack": "divers-bd6b6f41954e"
+          "pack": "divers-d002aa08cd0a"
         },
         {
           "path": "_internal/duckdb/_build_info.py",
           "sha256": "5fa7748da99fd4aa125c73760d25932704da67dcaebba6c9f0b247494e82f906",
           "size": 143,
-          "pack": "divers-bd6b6f41954e"
+          "pack": "divers-d002aa08cd0a"
         },
         {
           "path": "_internal/duckdb/_dbapi_type_object.py",
           "sha256": "d46da4a5cc2a6bc4b80a87c24356627f094998d494a1b5ddc90e612dd447ef96",
           "size": 7470,
-          "pack": "divers-bd6b6f41954e"
+          "pack": "divers-d002aa08cd0a"
         },
         {
           "path": "_internal/duckdb/_expression.py",
           "sha256": "84010ce95590bc531faf146d963dcb940489945853100db345f63aa9ca611d70",
           "size": 84951,
-          "pack": "divers-bd6b6f41954e"
+          "pack": "divers-d002aa08cd0a"
         },
         {
           "path": "_internal/duckdb/_expression_aggregates.py",
           "sha256": "df09bbe7e5eff1b988c74e45aba29a2ee11e20958050a0ca1da388f0da762823",
           "size": 7621,
-          "pack": "divers-bd6b6f41954e"
+          "pack": "divers-d002aa08cd0a"
         },
         {
           "path": "_internal/duckdb/_expression_namespaces.py",
           "sha256": "52177df2e96db884865bd2e6bc13e9b28f6d58b7c3cc79a200c4f7713000690c",
           "size": 51132,
-          "pack": "divers-bd6b6f41954e"
+          "pack": "divers-d002aa08cd0a"
         },
         {
           "path": "_internal/duckdb/_relation.py",
           "sha256": "24eae6ba1fdeaa51adce4c06e8f98c226fb8c0767c96ca02c19a3c7027c791c5",
           "size": 210231,
-          "pack": "divers-bd6b6f41954e"
+          "pack": "divers-d002aa08cd0a"
         },
         {
           "path": "_internal/duckdb/_seam.py",
           "sha256": "aac5667ccc3ab900e2c0a12f1dfbd6eda5473cfa7b4afdf4e55dc98b0cf1dcdd",
           "size": 9752,
-          "pack": "divers-bd6b6f41954e"
+          "pack": "divers-d002aa08cd0a"
         },
         {
           "path": "_internal/duckdb/_sources/__init__.py",
           "sha256": "e8f00dbfb2a99c375db9e913d2a5e5c5d35a72d8b9904e825c1afd01e0443e78",
           "size": 2492,
-          "pack": "divers-bd6b6f41954e"
+          "pack": "divers-d002aa08cd0a"
         },
         {
           "path": "_internal/duckdb/_sources/arrow.py",
           "sha256": "4a005db8d5695ccb81a186baa6bbfaae38ad9eeed925763b299a5f29ccd1c6a6",
           "size": 6671,
-          "pack": "divers-bd6b6f41954e"
+          "pack": "divers-d002aa08cd0a"
         },
         {
           "path": "_internal/duckdb/_sources/nodes.py",
           "sha256": "ce8a5dcdbc634b1332168b58a0cf9556ddfb63f298153f2bf9b7f801c018cf12",
           "size": 8964,
-          "pack": "divers-bd6b6f41954e"
+          "pack": "divers-d002aa08cd0a"
         },
         {
           "path": "_internal/duckdb/_sources/polars.py",
           "sha256": "7d0f1f86ab12dbe98e0f8fb20305b07c5b88472a365ae624677857a00984ed8f",
           "size": 4055,
-          "pack": "divers-bd6b6f41954e"
+          "pack": "divers-d002aa08cd0a"
         },
         {
           "path": "_internal/duckdb/_sources/pyarrow.py",
           "sha256": "9cf85ea5a11e041d2dd21768d3ce6f96e1b93448b8e1eeb2eb89b78577353eea",
           "size": 5833,
-          "pack": "divers-bd6b6f41954e"
+          "pack": "divers-d002aa08cd0a"
         },
         {
           "path": "_internal/duckdb/_sources/to_arrow.py",
           "sha256": "9b9cf36f3b8ff08a60f4ad9b4bd2be41c1704953587cc3af527c6cfc5c12cd05",
           "size": 12393,
-          "pack": "divers-bd6b6f41954e"
+          "pack": "divers-d002aa08cd0a"
         },
         {
           "path": "_internal/duckdb/_sources/to_polars.py",
           "sha256": "0c496bae8aa4b3ef65cb9ccefe0a03f836c9f0120219f960d460411d293e57fc",
           "size": 8434,
-          "pack": "divers-bd6b6f41954e"
+          "pack": "divers-d002aa08cd0a"
         },
         {
           "path": "_internal/duckdb/_sql_keywords.py",
           "sha256": "b05c95e7b711ccb6322334da5c18f9adbd4ff522bf05e3f23350131a2eec4db7",
           "size": 15259,
-          "pack": "divers-bd6b6f41954e"
+          "pack": "divers-d002aa08cd0a"
         },
         {
           "path": "_internal/duckdb/_version.py",
           "sha256": "5fb03c1c61f5b9e6c759f4e36c74b44d6e2e41c948392eca333ef5c45ee06d5d",
           "size": 1602,
-          "pack": "divers-bd6b6f41954e"
+          "pack": "divers-d002aa08cd0a"
         },
         {
           "path": "_internal/duckdb/bytes_io_wrapper.py",
           "sha256": "279ba41912fd5341b09eba239e4b7290aa130bcf349be29fb61a4140483d82b8",
           "size": 3131,
-          "pack": "divers-bd6b6f41954e"
+          "pack": "divers-d002aa08cd0a"
         },
         {
           "path": "_internal/duckdb/experimental/__init__.py",
           "sha256": "f733ca00b7082af92b17a29403c0a92af44cd98ad8f5aeba3697e9440a6b779c",
           "size": 67,
-          "pack": "divers-bd6b6f41954e"
+          "pack": "divers-d002aa08cd0a"
         },
         {
           "path": "_internal/duckdb/experimental/spark/LICENSE",
           "sha256": "bc219cdc6410cc929715f4622ce2424af890049b071f34d68dec1955554bf332",
           "size": 13646,
-          "pack": "divers-bd6b6f41954e"
+          "pack": "divers-d002aa08cd0a"
         },
         {
           "path": "_internal/duckdb/experimental/spark/__init__.py",
           "sha256": "a442462e6a8b1b7754df07695c4886c77955a72ad3a88a8d5e59190f25bdb86f",
           "size": 273,
-          "pack": "divers-bd6b6f41954e"
+          "pack": "divers-d002aa08cd0a"
         },
         {
           "path": "_internal/duckdb/experimental/spark/_globals.py",
           "sha256": "1fa324b55e4d5f181d8dacf1a63b55de0a5f3d19c7ca51db77af6fb5530c1eb3",
           "size": 2577,
-          "pack": "divers-bd6b6f41954e"
+          "pack": "divers-d002aa08cd0a"
         },
         {
           "path": "_internal/duckdb/experimental/spark/_typing.py",
           "sha256": "d092bdb9e8037d91332dd12bd5cc39974b51052175a58c8f6c9e4abd10c54aac",
           "size": 1366,
-          "pack": "divers-bd6b6f41954e"
+          "pack": "divers-d002aa08cd0a"
         },
         {
           "path": "_internal/duckdb/experimental/spark/conf.py",
           "sha256": "eae5c768a5b51145053574fc252eb6b717464da79945d0e42e33dfcc2fa701a6",
           "size": 1576,
-          "pack": "divers-bd6b6f41954e"
+          "pack": "divers-d002aa08cd0a"
         },
         {
           "path": "_internal/duckdb/experimental/spark/context.py",
           "sha256": "d978bfd333cde555a8a8e6ede66e2e85b04e021b23f95b9d71821f6d5f0948d8",
           "size": 6929,
-          "pack": "divers-bd6b6f41954e"
+          "pack": "divers-d002aa08cd0a"
         },
         {
           "path": "_internal/duckdb/experimental/spark/errors/__init__.py",
           "sha256": "23a06b7a86445c14fc016aedae2b62062c4cf2640b7e60cf6a5f6224ea4ae0c8",
           "size": 2200,
-          "pack": "divers-bd6b6f41954e"
+          "pack": "divers-d002aa08cd0a"
         },
         {
           "path": "_internal/duckdb/experimental/spark/errors/error_classes.py",
           "sha256": "9b47cd61ce82ac2186ef254d443cf09d8b64557efde8b773bb3585f34a4c1418",
           "size": 31729,
-          "pack": "divers-bd6b6f41954e"
+          "pack": "divers-d002aa08cd0a"
         },
         {
           "path": "_internal/duckdb/experimental/spark/errors/exceptions/__init__.py",
           "sha256": "0ec6cf35518911567f1c129c261e3eb0ffd6f6fe3bf3d188b28f6c33b774c85d",
           "size": 814,
-          "pack": "divers-bd6b6f41954e"
+          "pack": "divers-d002aa08cd0a"
         },
         {
           "path": "_internal/duckdb/experimental/spark/errors/exceptions/base.py",
           "sha256": "873ad24870db6811bb051b8dd1667cd847cc5be5623b3e422a965350375c06a8",
           "size": 5629,
-          "pack": "divers-bd6b6f41954e"
+          "pack": "divers-d002aa08cd0a"
         },
         {
           "path": "_internal/duckdb/experimental/spark/errors/utils.py",
           "sha256": "9ced2ccdcb05a4cf35c6109e17f47b99935cd7b040b821239aa43f0b01746b2a",
           "size": 4830,
-          "pack": "divers-bd6b6f41954e"
+          "pack": "divers-d002aa08cd0a"
         },
         {
           "path": "_internal/duckdb/experimental/spark/exception.py",
           "sha256": "fadf9ea8346a538adfb19319265a3020c81b9e27d663e87979df1c4cfaa5c764",
           "size": 595,
-          "pack": "divers-bd6b6f41954e"
+          "pack": "divers-d002aa08cd0a"
         },
         {
           "path": "_internal/duckdb/experimental/spark/sql/__init__.py",
           "sha256": "dd2bfb3869c0fd02d685e64ab21d4bb383adec8574854b702b8e4540ba3bec27",
           "size": 308,
-          "pack": "divers-bd6b6f41954e"
+          "pack": "divers-d002aa08cd0a"
         },
         {
           "path": "_internal/duckdb/experimental/spark/sql/_typing.py",
           "sha256": "607be98f5d2577494fe4211de41d9fe5575787eca70246eef5cbf1e6c27dfd1f",
           "size": 2225,
-          "pack": "divers-bd6b6f41954e"
+          "pack": "divers-d002aa08cd0a"
         },
         {
           "path": "_internal/duckdb/experimental/spark/sql/catalog.py",
           "sha256": "9fdaad96849c901b76ef42750f7c6df4ad14df4a6bf78e80ea693bd183a09ff7",
           "size": 2529,
-          "pack": "divers-bd6b6f41954e"
+          "pack": "divers-d002aa08cd0a"
         },
         {
           "path": "_internal/duckdb/experimental/spark/sql/column.py",
           "sha256": "6d9f3fd739b3029437134c31e572b9969dfe5812bf1b927b9a9b4c04839ec8d1",
           "size": 41839,
-          "pack": "divers-bd6b6f41954e"
+          "pack": "divers-d002aa08cd0a"
         },
         {
           "path": "_internal/duckdb/experimental/spark/sql/conf.py",
           "sha256": "35c9164ccbbdf6c01ccfeb40c371163ac9a86ab96831e79f71d03711b0598449",
           "size": 726,
-          "pack": "divers-bd6b6f41954e"
+          "pack": "divers-d002aa08cd0a"
         },
         {
           "path": "_internal/duckdb/experimental/spark/sql/dataframe.py",
           "sha256": "dfafe2f85a4a04c4c747ec6c55051a345ae72ad5d0e1809fcc7941d2dc11a00e",
           "size": 106359,
-          "pack": "divers-bd6b6f41954e"
+          "pack": "divers-d002aa08cd0a"
         },
         {
           "path": "_internal/duckdb/experimental/spark/sql/functions.py",
           "sha256": "2e5248b3a83d2a90c72a3f0502d0a8e6edf54103b19cde3db57dac6cbf7f3706",
           "size": 216622,
-          "pack": "divers-bd6b6f41954e"
+          "pack": "divers-d002aa08cd0a"
         },
         {
           "path": "_internal/duckdb/experimental/spark/sql/group.py",
           "sha256": "b98a4968d90b2fc0dd87677b74d6f368aa740e4cc21c3554d69d47d4a7d48fbe",
           "size": 14870,
-          "pack": "divers-bd6b6f41954e"
+          "pack": "divers-d002aa08cd0a"
         },
         {
           "path": "_internal/duckdb/experimental/spark/sql/readwriter.py",
           "sha256": "d4b4cf5751b5425cbdfc6a4c4a83a3174fc34fbda16a0b6ac1380e5740f3205b",
           "size": 37828,
-          "pack": "divers-bd6b6f41954e"
+          "pack": "divers-d002aa08cd0a"
         },
         {
           "path": "_internal/duckdb/experimental/spark/sql/session.py",
           "sha256": "4eb96301b9a034b1f9569fd02542943fea41c3adae7bfe82389a45fd56f24b89",
           "size": 20592,
-          "pack": "divers-bd6b6f41954e"
+          "pack": "divers-d002aa08cd0a"
         },
         {
           "path": "_internal/duckdb/experimental/spark/sql/streaming.py",
           "sha256": "2818927c350b6e0220fed28a53a3caec6a78721c276fcff8d17c74886f2cc4de",
           "size": 1055,
-          "pack": "divers-bd6b6f41954e"
+          "pack": "divers-d002aa08cd0a"
         },
         {
           "path": "_internal/duckdb/experimental/spark/sql/type_utils.py",
           "sha256": "ce495eb433bf86ef6eb0d5f1c499d0ee2edbadc19a8396a5940d132b983ad725",
           "size": 3693,
-          "pack": "divers-bd6b6f41954e"
+          "pack": "divers-d002aa08cd0a"
         },
         {
           "path": "_internal/duckdb/experimental/spark/sql/types.py",
           "sha256": "37656f237cc2878630e50c74d9b76f7f37e3cd1819ce386d44080150256d6daa",
           "size": 77218,
-          "pack": "divers-bd6b6f41954e"
+          "pack": "divers-d002aa08cd0a"
         },
         {
           "path": "_internal/duckdb/experimental/spark/sql/udf.py",
           "sha256": "ff85f1120728cea4427c2562084930f18e2b7bc30b4e4702f0da413a5b9bd6ea",
           "size": 8163,
-          "pack": "divers-bd6b6f41954e"
+          "pack": "divers-d002aa08cd0a"
         },
         {
           "path": "_internal/duckdb/filesystem.py",
           "sha256": "6916df3f886f355c49c3de8137e266aabb933e292a501f2d9e2699f9ddcfbb40",
           "size": 1332,
-          "pack": "divers-bd6b6f41954e"
+          "pack": "divers-d002aa08cd0a"
         },
         {
           "path": "_internal/duckdb/func/__init__.py",
           "sha256": "6c822b5a3009634dbcfa1478d7284d986d199ef30f6e1c51da5e0924a0120dbd",
           "size": 206,
-          "pack": "divers-bd6b6f41954e"
+          "pack": "divers-d002aa08cd0a"
         },
         {
           "path": "_internal/duckdb/polars_io.py",
           "sha256": "e53050f401cfdf394be7e8b524f85e828c6b8d26620514b335edc6b2d3dd2b8b",
           "size": 33075,
-          "pack": "divers-bd6b6f41954e"
+          "pack": "divers-d002aa08cd0a"
         },
         {
           "path": "_internal/duckdb/py.typed",
           "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
           "size": 0,
-          "pack": "divers-bd6b6f41954e"
+          "pack": "divers-d002aa08cd0a"
         },
         {
           "path": "_internal/duckdb/query_graph/__init__.py",
           "sha256": "21a419c17812b0cd5d648f1694e541193a865036c85e9f2afa25c418306fc805",
           "size": 82,
-          "pack": "divers-bd6b6f41954e"
+          "pack": "divers-d002aa08cd0a"
         },
         {
           "path": "_internal/duckdb/query_graph/__main__.py",
           "sha256": "1341e76396b1800d13eef21d3c89c86c80b720c3c78eaa6547d33b1615fa9391",
           "size": 22393,
-          "pack": "divers-bd6b6f41954e"
+          "pack": "divers-d002aa08cd0a"
         },
         {
           "path": "_internal/duckdb/sqltypes/__init__.py",
           "sha256": "5936d44f463f4b78f366b443a48451d2d48a930a10029584f424449f72b998b3",
           "size": 1009,
-          "pack": "divers-bd6b6f41954e"
+          "pack": "divers-d002aa08cd0a"
         },
         {
           "path": "_internal/duckdb/udf.py",
           "sha256": "fff3859b7204794822fc62c38d1cc78f8815482a3ac0be30556d88d4ec27bc32",
           "size": 797,
-          "pack": "divers-bd6b6f41954e"
+          "pack": "divers-d002aa08cd0a"
         },
         {
           "path": "_internal/duckdb/value/__init__.py",
           "sha256": "2f7148aca4a70a7be18c633a0c2c04e10db0dceb8598c8315c9333667795f1d3",
           "size": 14,
-          "pack": "divers-bd6b6f41954e"
+          "pack": "divers-d002aa08cd0a"
         },
         {
           "path": "_internal/duckdb/value/constant/__init__.py",
           "sha256": "603b3982dda3e0d826a694c2f3f8af7c771fba795f38f38490c2f663b5bd564e",
           "size": 6095,
-          "pack": "divers-bd6b6f41954e"
+          "pack": "divers-d002aa08cd0a"
         },
         {
           "path": "_internal/faster_whisper-1.2.1.dist-info/INSTALLER",
           "sha256": "ceebae7b8927a3227e5303cf5e0f1f7b34bb542ad7250ac03fbcde36ec2f1508",
           "size": 4,
-          "pack": "divers-bd6b6f41954e"
+          "pack": "divers-d002aa08cd0a"
         },
         {
           "path": "_internal/faster_whisper-1.2.1.dist-info/LICENSE",
           "sha256": "af6798135e729f8aa6c853936d037dfdea449734d26b8ea6a89805fca758c0d5",
           "size": 1064,
-          "pack": "divers-bd6b6f41954e"
+          "pack": "divers-d002aa08cd0a"
         },
         {
           "path": "_internal/faster_whisper-1.2.1.dist-info/METADATA",
           "sha256": "b85622132a43897972924db98e024c0d40dcec19c577b1ee5640f1bc1b59aada",
           "size": 16616,
-          "pack": "divers-bd6b6f41954e"
+          "pack": "divers-d002aa08cd0a"
         },
         {
           "path": "_internal/faster_whisper-1.2.1.dist-info/RECORD",
           "sha256": "7e93610c4ffffcab687212e2e770c5a567dcff3e486f55c09ebed4fba7b694bc",
           "size": 1979,
-          "pack": "divers-bd6b6f41954e"
+          "pack": "divers-d002aa08cd0a"
         },
         {
           "path": "_internal/faster_whisper-1.2.1.dist-info/REQUESTED",
           "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
           "size": 0,
-          "pack": "divers-bd6b6f41954e"
+          "pack": "divers-d002aa08cd0a"
         },
         {
           "path": "_internal/faster_whisper-1.2.1.dist-info/WHEEL",
           "sha256": "b59a1e1a3b56c5645f769944ec4ddde3954f94b3509ef6ca8989f1ee0c00cbc0",
           "size": 92,
-          "pack": "divers-bd6b6f41954e"
+          "pack": "divers-d002aa08cd0a"
         },
         {
           "path": "_internal/faster_whisper-1.2.1.dist-info/top_level.txt",
           "sha256": "636865f23cdf2058d3db77b66d6d7f8d4154e9894fcf7700374dfb847b76b188",
           "size": 15,
-          "pack": "divers-bd6b6f41954e"
+          "pack": "divers-d002aa08cd0a"
         },
         {
           "path": "_internal/faster_whisper/__init__.py",
           "sha256": "5396c3a025a7b0cf81246fcd680c0bb7e384e2e587cc2e18f9518cef4c26d56c",
           "size": 430,
-          "pack": "divers-bd6b6f41954e"
+          "pack": "divers-d002aa08cd0a"
         },
         {
           "path": "_internal/faster_whisper/assets/__init__.py",
           "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
           "size": 0,
-          "pack": "divers-bd6b6f41954e"
+          "pack": "divers-d002aa08cd0a"
         },
         {
           "path": "_internal/faster_whisper/assets/silero_vad_v6.onnx",
           "sha256": "4cbf549b8326f60f80f2536d9eefeb450a9abe83365a098031c89719f1be17d2",
           "size": 1245151,
-          "pack": "divers-bd6b6f41954e"
+          "pack": "divers-d002aa08cd0a"
         },
         {
           "path": "_internal/faster_whisper/audio.py",
           "sha256": "60a1d8638f718cbf6d245aed3e5a5aa61c1f822a0b0fe9b48a7c928d47c23909",
           "size": 3506,
-          "pack": "divers-bd6b6f41954e"
+          "pack": "divers-d002aa08cd0a"
         },
         {
           "path": "_internal/faster_whisper/feature_extractor.py",
           "sha256": "e403966dbc592a53695eea2aea24fa60bab50ef6755e0076b311f907be7a397c",
           "size": 7592,
-          "pack": "divers-bd6b6f41954e"
+          "pack": "divers-d002aa08cd0a"
         },
         {
           "path": "_internal/faster_whisper/tokenizer.py",
           "sha256": "614a96b6a9660096e4f4e9fbe8860cd75ad250dce8e85a847998a3d6d48165d2",
           "size": 8429,
-          "pack": "divers-bd6b6f41954e"
+          "pack": "divers-d002aa08cd0a"
         },
         {
           "path": "_internal/faster_whisper/transcribe.py",
           "sha256": "5d5ffb00018561d3d529b2c72e1d9f5fff055bea725f3cccc7c6c67f5cc8ffe4",
           "size": 80403,
-          "pack": "divers-bd6b6f41954e"
+          "pack": "divers-d002aa08cd0a"
         },
         {
           "path": "_internal/faster_whisper/utils.py",
           "sha256": "5b36ceb9d0fd3961de8cfb144bd82f9a4ef3151b2e5958405a11efb4f3ac4f82",
           "size": 4946,
-          "pack": "divers-bd6b6f41954e"
+          "pack": "divers-d002aa08cd0a"
         },
         {
           "path": "_internal/faster_whisper/vad.py",
           "sha256": "37a9c774aefdd3162d936b896c8dcf5571b2ed938d65bffecfd631770049a18d",
           "size": 12543,
-          "pack": "divers-bd6b6f41954e"
+          "pack": "divers-d002aa08cd0a"
         },
         {
           "path": "_internal/faster_whisper/version.py",
           "sha256": "70ee45276562706d9787f105fb3010417fa9621fe6a9e2fad01a209f3044d9c5",
           "size": 50,
-          "pack": "divers-bd6b6f41954e"
+          "pack": "divers-d002aa08cd0a"
         },
         {
           "path": "_internal/frozenlist/_frozenlist.cp314-win_amd64.pyd",
           "sha256": "054e5d97884e8d833528aa3a98868204a3ec46cabb6a656e72432634d117880a",
           "size": 69632,
-          "pack": "divers-bd6b6f41954e"
+          "pack": "divers-d002aa08cd0a"
         },
         {
           "path": "_internal/httpcore2-2.18.1.dist-info/INSTALLER",
           "sha256": "ceebae7b8927a3227e5303cf5e0f1f7b34bb542ad7250ac03fbcde36ec2f1508",
           "size": 4,
-          "pack": "divers-bd6b6f41954e"
+          "pack": "divers-d002aa08cd0a"
         },
         {
           "path": "_internal/httpcore2-2.18.1.dist-info/METADATA",
           "sha256": "a7c50e830e5af756d2667d840e6ed4af0b39a3db636d0b25f5bc5950f9be16c4",
           "size": 31228,
-          "pack": "divers-bd6b6f41954e"
+          "pack": "divers-d002aa08cd0a"
         },
         {
           "path": "_internal/httpcore2-2.18.1.dist-info/RECORD",
           "sha256": "9554d34f445debcce77a530ffc443aab0dd75161948b40a70def783ee94bad82",
           "size": 4961,
-          "pack": "divers-bd6b6f41954e"
+          "pack": "divers-d002aa08cd0a"
         },
         {
           "path": "_internal/httpcore2-2.18.1.dist-info/WHEEL",
           "sha256": "da266b2640c891e0e1d24f528a428ca85b913feb9aea66f822bd40b04478044c",
           "size": 87,
-          "pack": "divers-bd6b6f41954e"
+          "pack": "divers-d002aa08cd0a"
         },
         {
           "path": "_internal/httpcore2-2.18.1.dist-info/licenses/LICENSE.md",
           "sha256": "c4df125c807b0613501e943a5c92496dd11d2c16604ce396097a8dde396304d9",
           "size": 1599,
-          "pack": "divers-bd6b6f41954e"
+          "pack": "divers-d002aa08cd0a"
         },
         {
           "path": "_internal/httpx2-2.18.1.dist-info/INSTALLER",
           "sha256": "ceebae7b8927a3227e5303cf5e0f1f7b34bb542ad7250ac03fbcde36ec2f1508",
           "size": 4,
-          "pack": "divers-bd6b6f41954e"
+          "pack": "divers-d002aa08cd0a"
         },
         {
           "path": "_internal/httpx2-2.18.1.dist-info/METADATA",
           "sha256": "216df11f352e603521da35ddf5d1c46964d808cccb0230c187172656d1ad03c9",
           "size": 9725,
-          "pack": "divers-bd6b6f41954e"
+          "pack": "divers-d002aa08cd0a"
         },
         {
           "path": "_internal/httpx2-2.18.1.dist-info/RECORD",
           "sha256": "c9929e98cb3622addf2bf013de5426a17aaee949f6d4146fbd1b8318edf9de10",
           "size": 4666,
-          "pack": "divers-bd6b6f41954e"
+          "pack": "divers-d002aa08cd0a"
         },
         {
           "path": "_internal/httpx2-2.18.1.dist-info/WHEEL",
           "sha256": "da266b2640c891e0e1d24f528a428ca85b913feb9aea66f822bd40b04478044c",
           "size": 87,
-          "pack": "divers-bd6b6f41954e"
+          "pack": "divers-d002aa08cd0a"
         },
         {
           "path": "_internal/httpx2-2.18.1.dist-info/entry_points.txt",
           "sha256": "dee899a2b4509500053681da0f1b8cb2691d8eddeb5139ae073f35b4b5c57506",
           "size": 45,
-          "pack": "divers-bd6b6f41954e"
+          "pack": "divers-d002aa08cd0a"
         },
         {
           "path": "_internal/httpx2-2.18.1.dist-info/licenses/LICENSE.md",
           "sha256": "7e7d6dbaf7fe160d39fd6e84fd02c33cab96bcbea34d36998d545bceb4a19c30",
           "size": 1589,
-          "pack": "divers-bd6b6f41954e"
+          "pack": "divers-d002aa08cd0a"
         },
         {
           "path": "_internal/jiter/jiter.cp314-win_amd64.pyd",
           "sha256": "a51e6208910e4482b181082a229de022d752ce99c1c2f4838a87d879d1b889ea",
           "size": 459776,
-          "pack": "divers-bd6b6f41954e"
+          "pack": "divers-d002aa08cd0a"
         },
         {
           "path": "_internal/multidict/_multidict.cp314-win_amd64.pyd",
           "sha256": "44a822765642589f1dc905ab58d016d127e0daff0358826b96a3c0da8868b291",
           "size": 130048,
-          "pack": "divers-bd6b6f41954e"
+          "pack": "divers-d002aa08cd0a"
         },
         {
           "path": "_internal/opentelemetry_api-1.46.1.dist-info/INSTALLER",
           "sha256": "ceebae7b8927a3227e5303cf5e0f1f7b34bb542ad7250ac03fbcde36ec2f1508",
           "size": 4,
-          "pack": "divers-bd6b6f41954e"
+          "pack": "divers-d002aa08cd0a"
         },
         {
           "path": "_internal/opentelemetry_api-1.46.1.dist-info/METADATA",
           "sha256": "265253ff457e475c90a949d147bf56ae10d17f96352562c7cfac9bb6a2784bf9",
           "size": 1462,
-          "pack": "divers-bd6b6f41954e"
+          "pack": "divers-d002aa08cd0a"
         },
         {
           "path": "_internal/opentelemetry_api-1.46.1.dist-info/RECORD",
           "sha256": "cfd0de3b9d52d81281bb91aca5af4a192b2b6a673fb6ce58f292d6bebd719b42",
           "size": 6896,
-          "pack": "divers-bd6b6f41954e"
+          "pack": "divers-d002aa08cd0a"
         },
         {
           "path": "_internal/opentelemetry_api-1.46.1.dist-info/WHEEL",
           "sha256": "da266b2640c891e0e1d24f528a428ca85b913feb9aea66f822bd40b04478044c",
           "size": 87,
-          "pack": "divers-bd6b6f41954e"
+          "pack": "divers-d002aa08cd0a"
         },
         {
           "path": "_internal/opentelemetry_api-1.46.1.dist-info/entry_points.txt",
           "sha256": "c1713489fe968e84206024b7c71be1e585009cea099f785eacfb0cddea3ed5b9",
           "size": 670,
-          "pack": "divers-bd6b6f41954e"
+          "pack": "divers-d002aa08cd0a"
         },
         {
           "path": "_internal/opentelemetry_api-1.46.1.dist-info/licenses/LICENSE",
           "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
           "size": 11357,
-          "pack": "divers-bd6b6f41954e"
+          "pack": "divers-d002aa08cd0a"
         },
         {
           "path": "_internal/propcache/_helpers_c.cp314-win_amd64.pyd",
           "sha256": "cb2e3b34bafecbe41b058cf858916b092659745e3112dae913a9e390ca3b2827",
           "size": 66048,
-          "pack": "divers-bd6b6f41954e"
+          "pack": "divers-d002aa08cd0a"
         },
         {
           "path": "_internal/pydantic-2.14.4.dist-info/INSTALLER",
           "sha256": "ceebae7b8927a3227e5303cf5e0f1f7b34bb542ad7250ac03fbcde36ec2f1508",
           "size": 4,
-          "pack": "divers-bd6b6f41954e"
+          "pack": "divers-d002aa08cd0a"
         },
         {
           "path": "_internal/pydantic-2.14.4.dist-info/METADATA",
           "sha256": "8f5e54d1880bfcdd9a002ae23f584484f73347b8e67b9c0697fd2a450dc2baae",
           "size": 143988,
-          "pack": "divers-bd6b6f41954e"
+          "pack": "divers-d002aa08cd0a"
         },
         {
           "path": "_internal/pydantic-2.14.4.dist-info/RECORD",
           "sha256": "8dfa91f6827bfffe3531c6c5f3e0ba0f79f127c713881938da8b958cb5504a6e",
           "size": 15592,
-          "pack": "divers-bd6b6f41954e"
+          "pack": "divers-d002aa08cd0a"
         },
         {
           "path": "_internal/pydantic-2.14.4.dist-info/WHEEL",
           "sha256": "da266b2640c891e0e1d24f528a428ca85b913feb9aea66f822bd40b04478044c",
           "size": 87,
-          "pack": "divers-bd6b6f41954e"
+          "pack": "divers-d002aa08cd0a"
         },
         {
           "path": "_internal/pydantic-2.14.4.dist-info/licenses/LICENSE",
           "sha256": "a9e186f3ca16b5eef84318e7a701721351a00cb7b8ae3a4394b67b49e3529ef3",
           "size": 1129,
-          "pack": "divers-bd6b6f41954e"
+          "pack": "divers-d002aa08cd0a"
         },
         {
           "path": "_internal/setuptools/_vendor/jaraco/text/Lorem ipsum.txt",
           "sha256": "37fedcffbf73c4eb9f058f47677cb33203a436ff9390e4d38a8e01c9dad28e0b",
           "size": 1335,
-          "pack": "divers-bd6b6f41954e"
-        },
-        {
-          "path": "_internal/simcoach/config_default.json",
-          "sha256": "81bfe2fe2d2ece6b7d4005e8495af6570798020449b597063887192ab18e0bd1",
-          "size": 12578,
-          "pack": "divers-bd6b6f41954e"
-        },
-        {
-          "path": "_internal/simcoach/livery/atlas_lmu.json",
-          "sha256": "f9ff0ab33937fc00628d433a9dd36283666fc7ddc2476b1bb5c20b360bbb0616",
-          "size": 229441,
-          "pack": "divers-bd6b6f41954e"
-        },
-        {
-          "path": "_internal/simcoach/livery/inspiration.json",
-          "sha256": "7f81be0ee11256f386e4a583967485c59fc478e20443de590ca7025a92799178",
-          "size": 722524,
-          "pack": "divers-bd6b6f41954e"
-        },
-        {
-          "path": "_internal/simcoach/reference_times.json",
-          "sha256": "fad8c508972a00d15a0bc4d2f6e4bcdc7ffc8446eca580f9c724a7b03e402365",
-          "size": 68870,
-          "pack": "divers-bd6b6f41954e"
-        },
-        {
-          "path": "_internal/simcoach/reperes_pistes.json",
-          "sha256": "ac90b253b2d6945279d3080e0e2b6606b260d8b3865c19379a815a719701420f",
-          "size": 877,
-          "pack": "divers-bd6b6f41954e"
-        },
-        {
-          "path": "_internal/simcoach/ui/cars_svg.js",
-          "sha256": "4b3d3b68d401922a6c2ca3fa48f4293bf2f32044b7f10210393107e9efbd5493",
-          "size": 88045,
-          "pack": "divers-bd6b6f41954e"
-        },
-        {
-          "path": "_internal/simcoach/ui/dashboard.css",
-          "sha256": "c7e3e96d3987271a2106e8e6a21c2b5db0e22771cd27dc0a3a49a3e6d6f3271e",
-          "size": 76926,
-          "pack": "divers-bd6b6f41954e"
-        },
-        {
-          "path": "_internal/simcoach/ui/dashboard.html",
-          "sha256": "ab6f12fb55e69fded2044c68837e25247c37838aa17af4250764dcb24e7150c4",
-          "size": 48761,
-          "pack": "divers-bd6b6f41954e"
-        },
-        {
-          "path": "_internal/simcoach/ui/dashboard/01_base.js",
-          "sha256": "dfd394d5af61aac56c33e0912529c14b4ed98590de98ab2ffe8b08c2201b2084",
-          "size": 22972,
-          "pack": "divers-bd6b6f41954e"
-        },
-        {
-          "path": "_internal/simcoach/ui/dashboard/02_carte.js",
-          "sha256": "bed0e27e36bcbf5f5515504fa874459ee8546c37ab64c71b7735bcad08a36455",
-          "size": 19141,
-          "pack": "divers-bd6b6f41954e"
-        },
-        {
-          "path": "_internal/simcoach/ui/dashboard/03_direct_tour.js",
-          "sha256": "2f8f6be1720b170adf64744ad1d9f71dde7fa5acb2e4efa38e370df89343ca65",
-          "size": 18416,
-          "pack": "divers-bd6b6f41954e"
-        },
-        {
-          "path": "_internal/simcoach/ui/dashboard/04_virages.js",
-          "sha256": "3f80bddf2148adc3fcb6bca0120a6aa7d4c798f3cb71cf088aecc560f438afd3",
-          "size": 13228,
-          "pack": "divers-bd6b6f41954e"
-        },
-        {
-          "path": "_internal/simcoach/ui/dashboard/05_target.js",
-          "sha256": "688537fc967b9889e98d4aa516087e3b4a24d64b55aa4e6848a6ce3b17e9aa89",
-          "size": 19521,
-          "pack": "divers-bd6b6f41954e"
-        },
-        {
-          "path": "_internal/simcoach/ui/dashboard/06_rythme_setup.js",
-          "sha256": "426df03f68716e7bb2acaf81da7ebccdce16201b822c5bf1756c5edc0277ffbf",
-          "size": 26074,
-          "pack": "divers-bd6b6f41954e"
-        },
-        {
-          "path": "_internal/simcoach/ui/dashboard/07_comparer.js",
-          "sha256": "05eb0b6c75e7e8f21ced7c09bd52cfac74574aa4041ddfcd78cc8932a592d409",
-          "size": 5364,
-          "pack": "divers-bd6b6f41954e"
-        },
-        {
-          "path": "_internal/simcoach/ui/dashboard/08_bilan_affichage.js",
-          "sha256": "69c36db449a744e7ad7e2d6f70e1adf204df38f04cbb28a05d16306f43cfadc0",
-          "size": 15484,
-          "pack": "divers-bd6b6f41954e"
-        },
-        {
-          "path": "_internal/simcoach/ui/dashboard/09_jeff.js",
-          "sha256": "37083f01c8da375468f495a7ce67edf8f9366c2184d1edc1210c790159a297f9",
-          "size": 22494,
-          "pack": "divers-bd6b6f41954e"
-        },
-        {
-          "path": "_internal/simcoach/ui/dashboard/10_assistant_aide.js",
-          "sha256": "acf204e8b922637a2c68543eff49914fca538b0b82a02e30e66e4e0e3fcbedfe",
-          "size": 22556,
-          "pack": "divers-bd6b6f41954e"
-        },
-        {
-          "path": "_internal/simcoach/ui/dashboard/11_boucle.js",
-          "sha256": "3aaf0d31f1cc281b887fd0b8cc86eeee36e1659104c98b071e15c5509fb2e368",
-          "size": 5209,
-          "pack": "divers-bd6b6f41954e"
-        },
-        {
-          "path": "_internal/simcoach/ui/dashboard/12_progres_revoir.js",
-          "sha256": "bdd729b2b15b7ffe81c6bc08b1b557e84119cab7934e2bbebcc97b6be93d7d1f",
-          "size": 12143,
-          "pack": "divers-bd6b6f41954e"
-        },
-        {
-          "path": "_internal/simcoach/ui/dashboard/13_coach047.js",
-          "sha256": "1f23d679a1bcb01cfb8cbd9015c6690e2602562515d747e41318703d94f18461",
-          "size": 14009,
-          "pack": "divers-bd6b6f41954e"
-        },
-        {
-          "path": "_internal/simcoach/ui/dashboard/14_communaute.js",
-          "sha256": "7f968855e1f5a7f5698b4aca2133a83c33bafa25c08393c2e7325e7a3831a241",
-          "size": 4261,
-          "pack": "divers-bd6b6f41954e"
-        },
-        {
-          "path": "_internal/simcoach/ui/dashboard/15_palette.js",
-          "sha256": "3f583ca97d4c72594f3a3cd1dbb88670e64d525e78bd696da40f171a995025db",
-          "size": 9797,
-          "pack": "divers-bd6b6f41954e"
-        },
-        {
-          "path": "_internal/simcoach/ui/icons/icon-128.png",
-          "sha256": "c35cd8fd123d0dce35728e7254a0471be70fabfc8f96eb34f7120d20927efe50",
-          "size": 22381,
-          "pack": "divers-bd6b6f41954e"
-        },
-        {
-          "path": "_internal/simcoach/ui/icons/icon-512.png",
-          "sha256": "4e6886a79c800051195a5153c29541565e316a98bf7c75b7de7e85741ed667df",
-          "size": 168076,
-          "pack": "divers-bd6b6f41954e"
-        },
-        {
-          "path": "_internal/simcoach/ui/icons/logo.svg",
-          "sha256": "b4938973c121afa0aff09af9d7c6e7c60cf59d737a3acf42819d5a091445d44a",
-          "size": 10131,
-          "pack": "divers-bd6b6f41954e"
-        },
-        {
-          "path": "_internal/simcoach/ui/identite.css",
-          "sha256": "7f1e2900de93d955432e1a928a722a97d9aaa4160c5de892c7449870be89ee79",
-          "size": 17104,
-          "pack": "divers-bd6b6f41954e"
-        },
-        {
-          "path": "_internal/simcoach/ui/ing.css",
-          "sha256": "1ccced32ad03fac52742eb0a547aac7265b7acd2fd320a8d39751e83d518c81f",
-          "size": 2263,
-          "pack": "divers-bd6b6f41954e"
-        },
-        {
-          "path": "_internal/simcoach/ui/ing_tab.js",
-          "sha256": "effea55a6356baae644ba3db834413879107b8d3bc07e0effb5ac9f0dfcfcee8",
-          "size": 15950,
-          "pack": "divers-bd6b6f41954e"
-        },
-        {
-          "path": "_internal/simcoach/ui/livree.css",
-          "sha256": "0084a76d098098ac3a7bde2861aa37cf893f50c166745a2fc65778d9b002e0f0",
-          "size": 9613,
-          "pack": "divers-bd6b6f41954e"
-        },
-        {
-          "path": "_internal/simcoach/ui/livree_tab.js",
-          "sha256": "7e6a2a0938ee632aa483acb422293f62cc57297b106fde6ca09192421074f1b9",
-          "size": 115288,
-          "pack": "divers-bd6b6f41954e"
-        },
-        {
-          "path": "_internal/simcoach/ui/overlay.html",
-          "sha256": "38a9c289528bbe51f37103eef5dd2b4761117f80e975b5696f8d72b1a89a1219",
-          "size": 37108,
-          "pack": "divers-bd6b6f41954e"
-        },
-        {
-          "path": "_internal/simcoach/ui/palette.css",
-          "sha256": "7530d01c142f119d3a536baefc8e29197c47592858c832fceb156b675acb3bd5",
-          "size": 3426,
-          "pack": "divers-bd6b6f41954e"
-        },
-        {
-          "path": "_internal/simcoach/ui/pilote.html",
-          "sha256": "3d5b7067eb09ad6164f988767f1f0e3ed0be5adf12361ab0561583bfe3885a81",
-          "size": 7387,
-          "pack": "divers-bd6b6f41954e"
-        },
-        {
-          "path": "_internal/simcoach/ui/repere.css",
-          "sha256": "214ea1dc587aac300d241f646b53820ce02d0a07a5248a9eb63a826a467266e5",
-          "size": 2299,
-          "pack": "divers-bd6b6f41954e"
-        },
-        {
-          "path": "_internal/simcoach/ui/repere.js",
-          "sha256": "34ddb6e1b9caa083da99b766ee3763b0a5d10b7ea941460aea0cb00e7b8c2c16",
-          "size": 10106,
-          "pack": "divers-bd6b6f41954e"
-        },
-        {
-          "path": "_internal/simcoach/ui/setup_tab.js",
-          "sha256": "bd1f32d849adbe279fa9f506030a745dbeb23ad0a42d82c5e9f99112bf39c2d6",
-          "size": 48842,
-          "pack": "divers-bd6b6f41954e"
+          "pack": "divers-d002aa08cd0a"
         },
         {
           "path": "_internal/tqdm-4.70.1.dist-info/INSTALLER",
           "sha256": "ceebae7b8927a3227e5303cf5e0f1f7b34bb542ad7250ac03fbcde36ec2f1508",
           "size": 4,
-          "pack": "divers-bd6b6f41954e"
+          "pack": "divers-d002aa08cd0a"
         },
         {
           "path": "_internal/tqdm-4.70.1.dist-info/METADATA",
           "sha256": "a5da70b966afea3a759716041bad7187f2ece02c22348cf9e7c0a512bbf15f57",
           "size": 57366,
-          "pack": "divers-bd6b6f41954e"
+          "pack": "divers-d002aa08cd0a"
         },
         {
           "path": "_internal/tqdm-4.70.1.dist-info/RECORD",
           "sha256": "8b5661e7521ce3a0f17850fd12356561366273567932ccc6130001163276506d",
           "size": 4551,
-          "pack": "divers-bd6b6f41954e"
+          "pack": "divers-d002aa08cd0a"
         },
         {
           "path": "_internal/tqdm-4.70.1.dist-info/WHEEL",
           "sha256": "61532836a2b3111b7ec23519c09df7c41180c27165fb872a6d8913b566b88ad1",
           "size": 91,
-          "pack": "divers-bd6b6f41954e"
+          "pack": "divers-d002aa08cd0a"
         },
         {
           "path": "_internal/tqdm-4.70.1.dist-info/entry_points.txt",
           "sha256": "45e2421fb522dd9ca1e8cd7a1383a1b19d6853b5ad31709f6eda3206118edbd6",
           "size": 39,
-          "pack": "divers-bd6b6f41954e"
+          "pack": "divers-d002aa08cd0a"
         },
         {
           "path": "_internal/tqdm-4.70.1.dist-info/licenses/LICENCE",
           "sha256": "fcff87c3a47ce8028a8512aa182d4fcf0ad1c90544ee75cf9b343684cac194de",
           "size": 1985,
-          "pack": "divers-bd6b6f41954e"
+          "pack": "divers-d002aa08cd0a"
         },
         {
           "path": "_internal/tqdm-4.70.1.dist-info/top_level.txt",
           "sha256": "34b89424d7e673d02dd79b3b254462c2fa8c123522f46e4f30646b98c6333523",
           "size": 5,
-          "pack": "divers-bd6b6f41954e"
+          "pack": "divers-d002aa08cd0a"
         },
         {
           "path": "_internal/yaml/_yaml.cp314-win_amd64.pyd",
           "sha256": "99b3b2abfd14276e3fb1262a4bb7f050bad432d0cc1bd127ea0fbf8503599415",
           "size": 258048,
-          "pack": "divers-bd6b6f41954e"
+          "pack": "divers-d002aa08cd0a"
         },
         {
           "path": "_internal/yarl/_quoting_c.cp314-win_amd64.pyd",
           "sha256": "3912a5ed94d6928ea73abf3308dcd40fe67223a037846d10d3a773203d807beb",
           "size": 82432,
-          "pack": "divers-bd6b6f41954e"
+          "pack": "divers-d002aa08cd0a"
         },
         {
           "path": "SimCoachApp.exe",
-          "sha256": "2c2def20ab7c7710e79f3a01a3bdf3019992327345af5b0057c2060c2b47804f",
+          "sha256": "0fa2f0ff9d00ed3b221b9763a66210a28e83e94548a3a74a2bf5215648bb2e12",
           "size": 6274560,
-          "pack": "fenetre-f1b30e148524"
+          "pack": "fenetre-8d47f3cbefbe"
         },
         {
           "path": "_internal/hf_xet/hf_xet.pyd",
@@ -3157,9 +2935,9 @@
         },
         {
           "path": "SimCoach.exe",
-          "sha256": "b1f8e21050cb9f2865f6ead76cbe55f2f16e1bb8e77c37fa921ee0e8690854c5",
-          "size": 23143514,
-          "pack": "moteur-82ae0001bbfa"
+          "sha256": "fccbfaaaeac5d2106625ecdd7c606bcc22347af3f43e9f1d751dbcf1f857c7c3",
+          "size": 23145676,
+          "pack": "moteur-8b9781287076"
         },
         {
           "path": "_internal/numpy-2.5.5.dist-info/DELVEWHEEL",
@@ -6054,6 +5832,240 @@
           "pack": "pygame-999ec6cea565"
         },
         {
+          "path": "_internal/simcoach/config_default.json",
+          "sha256": "81bfe2fe2d2ece6b7d4005e8495af6570798020449b597063887192ab18e0bd1",
+          "size": 12578,
+          "pack": "simcoach-d5d955d87691"
+        },
+        {
+          "path": "_internal/simcoach/livery/atlas_lmu.json",
+          "sha256": "f9ff0ab33937fc00628d433a9dd36283666fc7ddc2476b1bb5c20b360bbb0616",
+          "size": 229441,
+          "pack": "simcoach-d5d955d87691"
+        },
+        {
+          "path": "_internal/simcoach/livery/inspiration.json",
+          "sha256": "7f81be0ee11256f386e4a583967485c59fc478e20443de590ca7025a92799178",
+          "size": 722524,
+          "pack": "simcoach-d5d955d87691"
+        },
+        {
+          "path": "_internal/simcoach/reference_times.json",
+          "sha256": "fad8c508972a00d15a0bc4d2f6e4bcdc7ffc8446eca580f9c724a7b03e402365",
+          "size": 68870,
+          "pack": "simcoach-d5d955d87691"
+        },
+        {
+          "path": "_internal/simcoach/reperes_pistes.json",
+          "sha256": "ac90b253b2d6945279d3080e0e2b6606b260d8b3865c19379a815a719701420f",
+          "size": 877,
+          "pack": "simcoach-d5d955d87691"
+        },
+        {
+          "path": "_internal/simcoach/ui/cars_svg.js",
+          "sha256": "4b3d3b68d401922a6c2ca3fa48f4293bf2f32044b7f10210393107e9efbd5493",
+          "size": 88045,
+          "pack": "simcoach-d5d955d87691"
+        },
+        {
+          "path": "_internal/simcoach/ui/dashboard.css",
+          "sha256": "c7e3e96d3987271a2106e8e6a21c2b5db0e22771cd27dc0a3a49a3e6d6f3271e",
+          "size": 76926,
+          "pack": "simcoach-d5d955d87691"
+        },
+        {
+          "path": "_internal/simcoach/ui/dashboard.html",
+          "sha256": "ee59fe4ff39b7ddadb86c9eacede2c47f538478b5f47e16cda52afaef6c60ad3",
+          "size": 49069,
+          "pack": "simcoach-d5d955d87691"
+        },
+        {
+          "path": "_internal/simcoach/ui/dashboard/01_base.js",
+          "sha256": "df53c45b17506942690fd6455fcfa012dddd4d301f41b0ccf196bce6064b69c9",
+          "size": 25014,
+          "pack": "simcoach-d5d955d87691"
+        },
+        {
+          "path": "_internal/simcoach/ui/dashboard/02_carte.js",
+          "sha256": "a986106d12f3dc842e90e1f502a9be5b85fd0ef2a76af655da55cd85e2ed9966",
+          "size": 22030,
+          "pack": "simcoach-d5d955d87691"
+        },
+        {
+          "path": "_internal/simcoach/ui/dashboard/03_direct_tour.js",
+          "sha256": "2c6d5c2ad2c538a8e455ee9e50c7f23606816917676cda13348a4345324deb2d",
+          "size": 20444,
+          "pack": "simcoach-d5d955d87691"
+        },
+        {
+          "path": "_internal/simcoach/ui/dashboard/04_virages.js",
+          "sha256": "ae75606c0e0eae1b13f4fb4b6efc746b1dc8eea8c71d2562b303dabc25c29c48",
+          "size": 15041,
+          "pack": "simcoach-d5d955d87691"
+        },
+        {
+          "path": "_internal/simcoach/ui/dashboard/05_target.js",
+          "sha256": "688537fc967b9889e98d4aa516087e3b4a24d64b55aa4e6848a6ce3b17e9aa89",
+          "size": 19521,
+          "pack": "simcoach-d5d955d87691"
+        },
+        {
+          "path": "_internal/simcoach/ui/dashboard/06_rythme_setup.js",
+          "sha256": "ab1aaecaae9c1384a8f05105f8d3d75017ed274e64a07068afa2578dfe611f14",
+          "size": 26080,
+          "pack": "simcoach-d5d955d87691"
+        },
+        {
+          "path": "_internal/simcoach/ui/dashboard/07_comparer.js",
+          "sha256": "05eb0b6c75e7e8f21ced7c09bd52cfac74574aa4041ddfcd78cc8932a592d409",
+          "size": 5364,
+          "pack": "simcoach-d5d955d87691"
+        },
+        {
+          "path": "_internal/simcoach/ui/dashboard/08_bilan_affichage.js",
+          "sha256": "5edaff40477a6e1c1f1c901d7adc6bda6ed6fdd58793f2de5cb75a5de4da559a",
+          "size": 15528,
+          "pack": "simcoach-d5d955d87691"
+        },
+        {
+          "path": "_internal/simcoach/ui/dashboard/09_jeff.js",
+          "sha256": "37083f01c8da375468f495a7ce67edf8f9366c2184d1edc1210c790159a297f9",
+          "size": 22494,
+          "pack": "simcoach-d5d955d87691"
+        },
+        {
+          "path": "_internal/simcoach/ui/dashboard/10_assistant_aide.js",
+          "sha256": "acf204e8b922637a2c68543eff49914fca538b0b82a02e30e66e4e0e3fcbedfe",
+          "size": 22556,
+          "pack": "simcoach-d5d955d87691"
+        },
+        {
+          "path": "_internal/simcoach/ui/dashboard/11_boucle.js",
+          "sha256": "157811f5e9c4ce06b4ed7a486ddebdf04cc4d8bf0d2ea1c329de9f134a76b6ec",
+          "size": 5714,
+          "pack": "simcoach-d5d955d87691"
+        },
+        {
+          "path": "_internal/simcoach/ui/dashboard/12_progres_revoir.js",
+          "sha256": "bdd729b2b15b7ffe81c6bc08b1b557e84119cab7934e2bbebcc97b6be93d7d1f",
+          "size": 12143,
+          "pack": "simcoach-d5d955d87691"
+        },
+        {
+          "path": "_internal/simcoach/ui/dashboard/13_coach047.js",
+          "sha256": "1f23d679a1bcb01cfb8cbd9015c6690e2602562515d747e41318703d94f18461",
+          "size": 14009,
+          "pack": "simcoach-d5d955d87691"
+        },
+        {
+          "path": "_internal/simcoach/ui/dashboard/14_communaute.js",
+          "sha256": "7f968855e1f5a7f5698b4aca2133a83c33bafa25c08393c2e7325e7a3831a241",
+          "size": 4261,
+          "pack": "simcoach-d5d955d87691"
+        },
+        {
+          "path": "_internal/simcoach/ui/dashboard/15_palette.js",
+          "sha256": "537d3f93dd1ac3e91c842aa4b87a31f84ccd60f4627dce8881d02622e3e656e3",
+          "size": 10097,
+          "pack": "simcoach-d5d955d87691"
+        },
+        {
+          "path": "_internal/simcoach/ui/dashboard/16_mouvement.js",
+          "sha256": "28b0ae536b8ed5586f9b6389dd321e37ac36f204cb0b1017390028f843d3b9fd",
+          "size": 4199,
+          "pack": "simcoach-d5d955d87691"
+        },
+        {
+          "path": "_internal/simcoach/ui/icons/icon-128.png",
+          "sha256": "c35cd8fd123d0dce35728e7254a0471be70fabfc8f96eb34f7120d20927efe50",
+          "size": 22381,
+          "pack": "simcoach-d5d955d87691"
+        },
+        {
+          "path": "_internal/simcoach/ui/icons/icon-512.png",
+          "sha256": "4e6886a79c800051195a5153c29541565e316a98bf7c75b7de7e85741ed667df",
+          "size": 168076,
+          "pack": "simcoach-d5d955d87691"
+        },
+        {
+          "path": "_internal/simcoach/ui/icons/logo.svg",
+          "sha256": "b4938973c121afa0aff09af9d7c6e7c60cf59d737a3acf42819d5a091445d44a",
+          "size": 10131,
+          "pack": "simcoach-d5d955d87691"
+        },
+        {
+          "path": "_internal/simcoach/ui/identite.css",
+          "sha256": "d00517f3c5b51478f8170d766c8a983ef17a86a073b50e09aa71ae42a06d369e",
+          "size": 33665,
+          "pack": "simcoach-d5d955d87691"
+        },
+        {
+          "path": "_internal/simcoach/ui/ing.css",
+          "sha256": "1ccced32ad03fac52742eb0a547aac7265b7acd2fd320a8d39751e83d518c81f",
+          "size": 2263,
+          "pack": "simcoach-d5d955d87691"
+        },
+        {
+          "path": "_internal/simcoach/ui/ing_tab.js",
+          "sha256": "effea55a6356baae644ba3db834413879107b8d3bc07e0effb5ac9f0dfcfcee8",
+          "size": 15950,
+          "pack": "simcoach-d5d955d87691"
+        },
+        {
+          "path": "_internal/simcoach/ui/livree.css",
+          "sha256": "0084a76d098098ac3a7bde2861aa37cf893f50c166745a2fc65778d9b002e0f0",
+          "size": 9613,
+          "pack": "simcoach-d5d955d87691"
+        },
+        {
+          "path": "_internal/simcoach/ui/livree_tab.js",
+          "sha256": "7e6a2a0938ee632aa483acb422293f62cc57297b106fde6ca09192421074f1b9",
+          "size": 115288,
+          "pack": "simcoach-d5d955d87691"
+        },
+        {
+          "path": "_internal/simcoach/ui/marque.css",
+          "sha256": "7f5618ea970244a961d317ceb60dbe38544bbef098036104db6914b8d88d256f",
+          "size": 3252,
+          "pack": "simcoach-d5d955d87691"
+        },
+        {
+          "path": "_internal/simcoach/ui/overlay.html",
+          "sha256": "bdaa57c7561fa36982efc52e585401610ee91b48f43614aa8a4c06f1cb362692",
+          "size": 55001,
+          "pack": "simcoach-d5d955d87691"
+        },
+        {
+          "path": "_internal/simcoach/ui/palette.css",
+          "sha256": "7530d01c142f119d3a536baefc8e29197c47592858c832fceb156b675acb3bd5",
+          "size": 3426,
+          "pack": "simcoach-d5d955d87691"
+        },
+        {
+          "path": "_internal/simcoach/ui/pilote.html",
+          "sha256": "3d5b7067eb09ad6164f988767f1f0e3ed0be5adf12361ab0561583bfe3885a81",
+          "size": 7387,
+          "pack": "simcoach-d5d955d87691"
+        },
+        {
+          "path": "_internal/simcoach/ui/repere.css",
+          "sha256": "214ea1dc587aac300d241f646b53820ce02d0a07a5248a9eb63a826a467266e5",
+          "size": 2299,
+          "pack": "simcoach-d5d955d87691"
+        },
+        {
+          "path": "_internal/simcoach/ui/repere.js",
+          "sha256": "34ddb6e1b9caa083da99b766ee3763b0a5d10b7ea941460aea0cb00e7b8c2c16",
+          "size": 10106,
+          "pack": "simcoach-d5d955d87691"
+        },
+        {
+          "path": "_internal/simcoach/ui/setup_tab.js",
+          "sha256": "bd1f32d849adbe279fa9f506030a745dbeb23ad0a42d82c5e9f99112bf39c2d6",
+          "size": 48842,
+          "pack": "simcoach-d5d955d87691"
+        },
+        {
           "path": "_internal/_sounddevice_data/portaudio-binaries/.github/dependabot.yml",
           "sha256": "883b95e3be554fbadd92b315e4a8c6ea6ca688b64924e22dd61222b07f683507",
           "size": 118,
@@ -6115,9 +6127,9 @@
         },
         {
           "path": "_internal/base_library.zip",
-          "sha256": "1e9fd5b4c325c4486c5131b420d186f320f6c42c7f9ed1bbaa479d06923fd779",
+          "sha256": "2fb94fa20982ac38e2fe19b9bc82dd441c7c2d8beec59d984719dd5c1f18f340",
           "size": 1396401,
-          "pack": "stdlib-f5b67d029325"
+          "pack": "stdlib-2869d2294bb8"
         },
         {
           "path": "_internal/tokenizers-0.23.3.dist-info/INSTALLER",
@@ -6347,15 +6359,15 @@
           "sha256": "8f01b94bff9793b0b03ecc625e900bcae62d7aa0afec42b486a25cfb2187fcb9",
           "size": 23394701
         },
-        "divers-bd6b6f41954e": {
-          "url": "https://github.com/SimCoachDev/simcoach-releases/releases/download/v0.54.0-test.202612122138/SimCoach-pack-divers-bd6b6f41954e.zip",
-          "sha256": "a62861f6a52fec28608efe62cf44bdcbb512b44ddac8533bdd2087077c85a995",
-          "size": 3136942
+        "divers-d002aa08cd0a": {
+          "url": "https://github.com/SimCoachDev/simcoach-releases/releases/download/v0.55.1-test.202612122317/SimCoach-pack-divers-d002aa08cd0a.zip",
+          "sha256": "6d202e886a1b030c10f1beb06f1d133f99dca4a6b172e5c05e86d692c9d0a1dd",
+          "size": 2515137
         },
-        "fenetre-f1b30e148524": {
-          "url": "https://github.com/SimCoachDev/simcoach-releases/releases/download/v0.54.0-test.202612122138/SimCoach-pack-fenetre-f1b30e148524.zip",
-          "sha256": "651390b6cfbcd4fdbed9eb79f86b3a9c8aa58dd47882734ac9f8040319a3549a",
-          "size": 2094227
+        "fenetre-8d47f3cbefbe": {
+          "url": "https://github.com/SimCoachDev/simcoach-releases/releases/download/v0.55.1-test.202612122317/SimCoach-pack-fenetre-8d47f3cbefbe.zip",
+          "sha256": "8f31d40ccced9c7c62af65ae651655294d9282ce0e1d4268f50c9f65a88b8a1a",
+          "size": 2094229
         },
         "hf_xet-bdcd22cb5416": {
           "url": "https://github.com/SimCoachDev/simcoach-releases/releases/download/v0.49.0-test.202612082006/SimCoach-pack-hf_xet-bdcd22cb5416.zip",
@@ -6367,10 +6379,10 @@
           "sha256": "d33d43a423b147b8dbe4c8c367b2ed8cd665aa08f3858fa95bb4a082f99254ee",
           "size": 28305790
         },
-        "moteur-82ae0001bbfa": {
-          "url": "https://github.com/SimCoachDev/simcoach-releases/releases/download/v0.54.0-test.202612122138/SimCoach-pack-moteur-82ae0001bbfa.zip",
-          "sha256": "ae08f8dbec585fa8f525adbdf5c62a59c6deac454fcbf26567a18ceb42f25601",
-          "size": 22643503
+        "moteur-8b9781287076": {
+          "url": "https://github.com/SimCoachDev/simcoach-releases/releases/download/v0.55.1-test.202612122317/SimCoach-pack-moteur-8b9781287076.zip",
+          "sha256": "f6e0660ac9151a4a1e44aebdcd4a8a52f9706a98f965842c80de173db4e834ea",
+          "size": 22645349
         },
         "numpy-dac6c983cd04": {
           "url": "https://github.com/SimCoachDev/simcoach-releases/releases/download/v0.49.0-test.202612082006/SimCoach-pack-numpy-dac6c983cd04.zip",
@@ -6397,15 +6409,20 @@
           "sha256": "7beb8252173e33cd50c0901a2b2bab4c2387b5e45741c35ace048a702b01e42a",
           "size": 3411358
         },
+        "simcoach-d5d955d87691": {
+          "url": "https://github.com/SimCoachDev/simcoach-releases/releases/download/v0.55.1-test.202612122317/SimCoach-pack-simcoach-d5d955d87691.zip",
+          "sha256": "e5d6931a574bf6c40273808c0fd077732a7b53a44e020acba8e609254b7c05a5",
+          "size": 639496
+        },
         "sounddevice_data-a62d520632da": {
           "url": "https://github.com/SimCoachDev/simcoach-releases/releases/download/v0.49.0-test.202612082006/SimCoach-pack-sounddevice_data-a62d520632da.zip",
           "sha256": "9e9a1f6d2101c8753a0d957711d9cf81c1217147d29e727c9ba41676b78e621c",
           "size": 1006819
         },
-        "stdlib-f5b67d029325": {
-          "url": "https://github.com/SimCoachDev/simcoach-releases/releases/download/v0.54.0-test.202612122138/SimCoach-pack-stdlib-f5b67d029325.zip",
-          "sha256": "50d32c168d37b975c64cb59197298484aa869a23abd553259cb9dee143a07dc4",
-          "size": 426702
+        "stdlib-2869d2294bb8": {
+          "url": "https://github.com/SimCoachDev/simcoach-releases/releases/download/v0.55.1-test.202612122317/SimCoach-pack-stdlib-2869d2294bb8.zip",
+          "sha256": "2cb95e0ce2b00a1b0802e787663ef22ff49104bf0658fa7419abdc21dfe0d00f",
+          "size": 426314
         },
         "tokenizers-38f70a90e9b0": {
           "url": "https://github.com/SimCoachDev/simcoach-releases/releases/download/v0.49.0-test.202612082006/SimCoach-pack-tokenizers-38f70a90e9b0.zip",
@@ -6534,17 +6551,17 @@
     }
   ],
   "notes": [
-    "Nouvelle direction artistique « Nuit d'endurance » : panneaux au coin coupé avec leur repère orange, grille fine en fond, titres plus lisibles",
-    "Le fil du tour sous l'en-tête : l'avancement du tour en cours, à la couleur du mode, avec la voiture au bout",
-    "Animations : les pages arrivent panneau après panneau, les fenêtres s'ouvrent sur un fond flouté, un nouveau tour glisse dans la liste, le meilleur tour s'éclaire quand il tombe",
-    "Les réglages choisis s'allument au lieu de se remplir d'orange : l'orange plein ne montre plus que l'onglet ouvert et l'action principale",
-    "Panneaux vides : une zone hachurée qui dit ce qui va s'afficher et où en est le tour, au lieu d'une ligne perdue dans un coin",
-    "RYTHME : le chrono de chaque tour au-dessus de sa barre, et trois tours ne font plus trois barres géantes (consommation aussi)"
+    "Affichage en jeu, six nouveaux encadrés à cocher dans l'onglet AFFICHAGE. Feux de freinage : trois feux qui s'allument à 3, 2 puis 1 seconde du point de freinage de ta référence, puis tout rouge au moment de freiner (à lire du coin de l'œil)",
+    "Nouvel encadré Vitesse à la corde : ta vitesse face à celle visée au prochain virage, « à perdre » pendant le freinage, puis vert ou rouge selon la vitesse atteinte à la corde",
+    "Nouvel encadré Rapport conseillé : le rapport de ta référence à la corde, et « rétrograde » en orange tant qu'il en manque",
+    "Nouvel encadré Carte et fantôme : le circuit en petit, ta voiture et le fantôme de ton meilleur tour au même chrono, avec l'écart",
+    "Nouvel encadré Écart par virage : une pastille par virage remplie au fil du tour, verte si tu gagnes, rouge si tu perds (pâle : le tour d'avant)",
+    "Nouvel encadré Trace de frein comparée : ta pédale de frein contre celle de la référence, en grand, pendant le freinage"
   ],
   "launcher": {
     "version": 6,
-    "url": "https://github.com/SimCoachDev/simcoach-releases/releases/download/lanceur/SimCoach-Setup-45f0013168c5bd5f.exe",
-    "sha256": "f88b5b67522cfd87a0fae21adcee9beaa927cdc55a657b01a24b61059d383e39",
-    "size": 1075200
+    "sha256": "32bce1bde00e024b303bb0128830de80ea665777dce293a75cf03228eade8418",
+    "size": 1078272,
+    "url": "https://github.com/SimCoachDev/simcoach-releases/releases/download/lanceur/SimCoach-Setup-cdfba9f94fc9cf64.exe"
   }
 }
