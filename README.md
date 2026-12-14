@@ -375,8 +375,18 @@ La clé reste sur ton PC. Avec un fournisseur en ligne, chaque question est fact
 
 ## Désinstaller
 
-Supprime le dossier `%LOCALAPPDATA%\SimCoach` (colle ce chemin dans la barre d'adresse de l'Explorateur) et
-les raccourcis SimCoach du Bureau et du menu Démarrer. Pour garder tes données, copie d'abord le dossier `data`.
+*Paramètres Windows → Applications → Applications installées → **SimCoach** → Désinstaller.*
+
+SimCoach efface alors tout ce qu'il a installé : le programme, les raccourcis, tes réglages et tes données
+(tours, records, références, setups de Jeff, enregistrements), les voix et la reconnaissance vocale. Il propose
+ensuite, si tu en as :
+- de supprimer les **modèles d'IA** téléchargés pour Jeff dans Ollama (réponds *Non* si tu t'en sers ailleurs ;
+  Ollama lui-même se désinstalle à part) ;
+- de supprimer tes **sauvegardes** (`Documents\SimCoach`).
+
+Les setups déjà copiés dans les dossiers des jeux ne sont pas touchés. Pour garder tes données, fais d'abord une
+sauvegarde (onglet RÉGLAGES → *Sauvegarder*). SimCoach apparaît dans la liste des applications dès qu'il a été
+lancé une fois avec un lanceur à jour.
 
 ## Licence
 
