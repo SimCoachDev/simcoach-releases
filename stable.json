@@ -1,12 +1,12 @@
 {
-  "version": "0.57.0-test.202612141942",
+  "version": "0.57.1-test.202612151907",
   "channel": "stable",
-  "date": "2026-12-14 19:43",
+  "date": "2026-12-15 19:08",
   "min_launcher": 1,
   "components": [
     {
       "id": "programme",
-      "version": "0.57.0-test.202612141942",
+      "version": "0.57.1-test.202612151907",
       "when": "always",
       "dest": "app/{version}",
       "kind": "packs",
@@ -2641,9 +2641,9 @@
         },
         {
           "path": "SimCoachApp.exe",
-          "sha256": "0a2c727b307e106012b9734e8ac47cc19c90f46c70e78a1c3e3bb7d78b78ebf7",
+          "sha256": "ab6013d7a9ca06f10fb97c067f8117566869f3567b1a795e1c6fdfdf3142ee81",
           "size": 6274560,
-          "pack": "fenetre-b2c943c2014f"
+          "pack": "fenetre-5461b81d0128"
         },
         {
           "path": "_internal/hf_xet/hf_xet.pyd",
@@ -2935,9 +2935,9 @@
         },
         {
           "path": "SimCoach.exe",
-          "sha256": "cd31747412612a3c63186eb3966188cd2f31a2948664b6c4b2c54b6b930631a8",
+          "sha256": "e9b28a46007b976b3a54ae359f580a3e39a634a7835b7845f841bb04c35c96bc",
           "size": 23260264,
-          "pack": "moteur-be2b0fcd2fed"
+          "pack": "moteur-e31b1e44235d"
         },
         {
           "path": "_internal/numpy-2.5.5.dist-info/DELVEWHEEL",
@@ -6253,9 +6253,9 @@
         },
         {
           "path": "_internal/base_library.zip",
-          "sha256": "64cb284d8386f9fcfb54756e6bba29c143079e129968ae26dc6b909bcc7a06f8",
+          "sha256": "aa60f67b26470fbbbe443ebb3841d1720cdf79e54d8801c6d0ed4d7e1285d23d",
           "size": 1396401,
-          "pack": "stdlib-7654d6152e27"
+          "pack": "stdlib-fdf4551dd1b8"
         },
         {
           "path": "_internal/tokenizers-0.23.3.dist-info/INSTALLER",
@@ -6490,10 +6490,10 @@
           "sha256": "6d202e886a1b030c10f1beb06f1d133f99dca4a6b172e5c05e86d692c9d0a1dd",
           "size": 2515137
         },
-        "fenetre-b2c943c2014f": {
-          "url": "https://github.com/SimCoachDev/simcoach-releases/releases/download/v0.57.0-test.202612141942/SimCoach-pack-fenetre-b2c943c2014f.zip",
-          "sha256": "9f48c7e3693493903007874e80ffabaa278bc711c78121f4c4d460bf577a6c77",
-          "size": 2094224
+        "fenetre-5461b81d0128": {
+          "url": "https://github.com/SimCoachDev/simcoach-releases/releases/download/v0.57.1-test.202612151907/SimCoach-pack-fenetre-5461b81d0128.zip",
+          "sha256": "d700e8f111d0dadd1a347fe29ee51d963e19ee9117f6b06ac7cb0d62998df45f",
+          "size": 2094228
         },
         "hf_xet-bdcd22cb5416": {
           "url": "https://github.com/SimCoachDev/simcoach-releases/releases/download/v0.49.0-test.202612082006/SimCoach-pack-hf_xet-bdcd22cb5416.zip",
@@ -6505,10 +6505,10 @@
           "sha256": "d33d43a423b147b8dbe4c8c367b2ed8cd665aa08f3858fa95bb4a082f99254ee",
           "size": 28305790
         },
-        "moteur-be2b0fcd2fed": {
-          "url": "https://github.com/SimCoachDev/simcoach-releases/releases/download/v0.57.0-test.202612141942/SimCoach-pack-moteur-be2b0fcd2fed.zip",
-          "sha256": "ccfec6ed4000a74529174cc321e8a875bdafc73690c90a3091803d8cff4fbecb",
-          "size": 22759746
+        "moteur-e31b1e44235d": {
+          "url": "https://github.com/SimCoachDev/simcoach-releases/releases/download/v0.57.1-test.202612151907/SimCoach-pack-moteur-e31b1e44235d.zip",
+          "sha256": "84d23df55d4f808b0f48678705ace1824bdcaa59e4f63480e6fa4e68087b05b4",
+          "size": 22759749
         },
         "numpy-dac6c983cd04": {
           "url": "https://github.com/SimCoachDev/simcoach-releases/releases/download/v0.49.0-test.202612082006/SimCoach-pack-numpy-dac6c983cd04.zip",
@@ -6545,10 +6545,10 @@
           "sha256": "9e9a1f6d2101c8753a0d957711d9cf81c1217147d29e727c9ba41676b78e621c",
           "size": 1006819
         },
-        "stdlib-7654d6152e27": {
-          "url": "https://github.com/SimCoachDev/simcoach-releases/releases/download/v0.57.0-test.202612141942/SimCoach-pack-stdlib-7654d6152e27.zip",
-          "sha256": "2c4153860f4c162eae16156d6b639b9b34d0edc1a0898fd426eb58aa64c5903f",
-          "size": 426700
+        "stdlib-fdf4551dd1b8": {
+          "url": "https://github.com/SimCoachDev/simcoach-releases/releases/download/v0.57.1-test.202612151907/SimCoach-pack-stdlib-fdf4551dd1b8.zip",
+          "sha256": "9bbd65db521802433ff49223db2886857c2c15e9e51181e84ea9def7f1887ac7",
+          "size": 425062
         },
         "tokenizers-38f70a90e9b0": {
           "url": "https://github.com/SimCoachDev/simcoach-releases/releases/download/v0.49.0-test.202612082006/SimCoach-pack-tokenizers-38f70a90e9b0.zip",
@@ -6677,17 +6677,70 @@
     }
   ],
   "notes": [
-    "LIVE : le temps au tour affiché est maintenant celui du jeu, au millième, dès le passage de la ligne (avant, quelques centièmes d'écart avec LMU)",
-    "LIVE : « meilleur » montre le meilleur tour de la séance en cours (qualif, course…), et plus celui des essais ; le meilleur du week-end reste affiché dessous s'il est plus rapide",
-    "LIVE : l'écart en direct est plus précis (au millième) et c'est le même que dans l'affichage en jeu",
-    "LIVE : temps de secteur du jeu sur LMU, et limites de secteur placées au vrai passage",
-    "LIVE : le chrono tourne en continu dans la page au lieu d'avancer par à-coups ; numéro de tour du jeu ; plus de « 0:60,000 »",
-    "Setups LMU : Jeff connaît l'équilibre normal de chaque catégorie (LMP2, Hypercar, GT3…) au lieu de juger toutes les voitures comme une GT3"
+    "Mise à jour : le « Quoi de neuf » n'est plus coupé. Fenêtre plus grande, texte qui défile (molette ou flèches), une page par version avec « Précédent » / « Suivant »",
+    "Tu retrouves aussi les nouveautés des versions précédentes (les deux dernières versions et leurs correctifs)",
+    "La fenêtre reste ouverte après la mise à jour pour finir de lire, jusqu'à « Fermer »"
+  ],
+  "history": [
+    {
+      "version": "0.57.1",
+      "notes": [
+        "Mise à jour : le « Quoi de neuf » n'est plus coupé. Fenêtre plus grande, texte qui défile (molette ou flèches), une page par version avec « Précédent » / « Suivant »",
+        "Tu retrouves aussi les nouveautés des versions précédentes (les deux dernières versions et leurs correctifs)",
+        "La fenêtre reste ouverte après la mise à jour pour finir de lire, jusqu'à « Fermer »"
+      ]
+    },
+    {
+      "version": "0.57.0",
+      "notes": [
+        "LIVE : le temps au tour affiché est maintenant celui du jeu, au millième, dès le passage de la ligne (avant, quelques centièmes d'écart avec LMU)",
+        "LIVE : « meilleur » montre le meilleur tour de la séance en cours (qualif, course…), et plus celui des essais ; le meilleur du week-end reste affiché dessous s'il est plus rapide",
+        "LIVE : l'écart en direct est plus précis (au millième) et c'est le même que dans l'affichage en jeu",
+        "LIVE : temps de secteur du jeu sur LMU, et limites de secteur placées au vrai passage",
+        "LIVE : le chrono tourne en continu dans la page au lieu d'avancer par à-coups ; numéro de tour du jeu ; plus de « 0:60,000 »",
+        "Setups LMU : Jeff connaît l'équilibre normal de chaque catégorie (LMP2, Hypercar, GT3…) au lieu de juger toutes les voitures comme une GT3",
+        "Setups LMU : pressions réglées d'après la température idéale des pneus du jeu, variante qualif sur l'énergie virtuelle (GT3, Hypercar)",
+        "Setups LMU : ABS lu sur la voiture et raisonné d'après le nom de la carte du jeu (Balanced, Understeer, Oversteer)",
+        "Setups Hypercar : conseils selon la voiture (LMDh, LMH hybride avant, LMH sans hybride), récupération d'énergie, moteur électrique",
+        "Setups LMU : 3e élément des prototypes (cales, amortisseurs), jeu de rapports et gomme conseillés par leur nom, pas du répartiteur appris sur ta voiture",
+        "Le rejeu d'une séance n'écrit plus jamais de setups dans le dossier du jeu"
+      ]
+    },
+    {
+      "version": "0.56.1",
+      "notes": [
+        "Panneaux encore vides (TOUR, VIRAGES, MES TOURS, RÉFÉRENCE) : ils disent au centre ce qui va s'afficher et combien de tours il reste, au lieu de cadres muets",
+        "VIRAGES : plus de « Chargement du virage… » sans fin avant que la carte du circuit soit prête",
+        "Thème clair : l'atelier de livrées redevient lisible (champs, messages de Jeff), la vue pilote passe en clair elle aussi, et les textes orange se lisent sur fond clair",
+        "Mode daltonien : le halo du panneau d'écart, les flèches et les jauges prennent enfin les couleurs daltoniennes, comme les traces de référence de l'affichage en jeu",
+        "Le panneau de stand garde ses couleurs de vrai panneau dans les deux thèmes"
+      ]
+    },
+    {
+      "version": "0.56.0",
+      "notes": [
+        "Livrées : bouton « Motifs… » (flammes, gueule de requin, damier, rond de numéro, étoiles, vagues, chevrons…) ajoutés à la composition et gardés quand tu varies ou changes de style ; sur ACC, ils s'ajoutent à ta description",
+        "Bibliothèque de sponsors : importe tes logos (fichiers, dossier ou .zip, SVG compris), range-les par catégorie, clique-les pour les poser ; « Castrol » tapé dans les sponsors prend le logo Castrol de ta bibliothèque",
+        "Sponsors inventés : l'atelier dessine des marques qui n'existent pas (pneus, huile, boisson, tech…), ou un logo pour les noms qui n'en ont pas",
+        "Chercher un logo sur Wikimedia Commons, avec sa licence gardée à côté",
+        "Nouveaux emplacements de sponsors sur LMU : bandeau de pare-brise, aileron, dérives, lame avant, partenaires techniques à l'arrière",
+        "Un logo qui se lit mal sur la peinture passe en blanc ou en noir, comme sur les vraies livrées ; plaque d'autocollant au choix derrière un logo",
+        "12 polices de course libres embarquées (Saira, Titillium, Barlow, Orbitron, Russo One…)",
+        "Palette tirée d'un sponsor (🎨) : la livrée prend les couleurs du logo",
+        "Finitions : sobre, course (liserés, extincteur, crochets de remorquage) ou chargé (ombre de caisse, carburant, feu de pluie ou hybride)",
+        "Plaques de numéro selon l'épreuve sur LMU : championnat du monde ou 24 Heures du Mans (Calques du modèle)",
+        "« Vue voiture… » : le flanc et le dessus de la voiture d'un seul tenant, sous une lumière qui suit la finition (brillant, mat, chrome…)",
+        "Plus d'inspiration : l'atelier s'appuie maintenant sur 197 livrées populaires de la communauté LMU (60 avant), LMP3, GTE et Garage 56 compris",
+        "Kit d'équipe : la livrée déclinée pour chaque voiture de l'écurie (numéros, autres modèles, voiture sœur aux couleurs inversées)",
+        "Logo PNG redessiné en SVG (net en grand), détourage par IA (modèle téléchargé à ta demande), export PSD en calques pour finir dans Photoshop, GIMP ou Photopea",
+        "LMU : la finition se règle dans le showroom du jeu (le fichier de livrée ne la porte pas) ; l'atelier le rappelle à l'export"
+      ]
+    }
   ],
   "launcher": {
-    "version": 7,
-    "sha256": "24f547e4cfb2ecf8fb0b108a08c529300ee2b28d234111bf166e8e1e25b36eef",
-    "size": 1172480,
-    "url": "https://github.com/SimCoachDev/simcoach-releases/releases/download/lanceur/SimCoach-Setup-6a909af8e9a0e0d9.exe"
+    "version": 8,
+    "sha256": "c6a4e01dfe12e4df9dda5f436222e12db31dba5e465d5cd1437e799fb041a014",
+    "size": 1184256,
+    "url": "https://github.com/SimCoachDev/simcoach-releases/releases/download/lanceur/SimCoach-Setup-4beadf2d556fed23.exe"
   }
 }
