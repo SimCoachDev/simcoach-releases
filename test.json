@@ -1,12 +1,12 @@
 {
-  "version": "0.58.2-test.202612191445",
+  "version": "0.60.0-test.202612202335",
   "channel": "test",
-  "date": "2026-12-19 14:45",
+  "date": "2026-12-20 23:35",
   "min_launcher": 1,
   "components": [
     {
       "id": "programme",
-      "version": "0.58.2-test.202612191445",
+      "version": "0.60.0-test.202612202335",
       "when": "always",
       "dest": "app/{version}",
       "kind": "packs",
@@ -2641,9 +2641,9 @@
         },
         {
           "path": "SimCoachApp.exe",
-          "sha256": "ba8fd4f620a88c0ca1db163387fcc8828cb573d697ebca72c38f7677dafc5caf",
+          "sha256": "52ccf2ad8ee193834606f562470bd785d709d74ed2a82e23530b57835a3d30bd",
           "size": 6274560,
-          "pack": "fenetre-96446a93547d"
+          "pack": "fenetre-010b58f153c0"
         },
         {
           "path": "_internal/hf_xet/hf_xet.pyd",
@@ -2935,9 +2935,9 @@
         },
         {
           "path": "SimCoach.exe",
-          "sha256": "f0567293def83296e755720167a85a26de8e545e97e9e3652d188620389c3b88",
-          "size": 23330025,
-          "pack": "moteur-2aaf8eb7c3f5"
+          "sha256": "86fd9c06d3af4049be3e792f8c2e2a954e94a27caa0fcb54e7a37f6afbde0e0e",
+          "size": 23339264,
+          "pack": "moteur-679f6021cc4b"
         },
         {
           "path": "_internal/numpy-2.5.5.dist-info/DELVEWHEEL",
@@ -5835,487 +5835,643 @@
           "path": "_internal/simcoach/config_default.json",
           "sha256": "81bfe2fe2d2ece6b7d4005e8495af6570798020449b597063887192ab18e0bd1",
           "size": 12578,
-          "pack": "simcoach-ef1211c93567"
+          "pack": "simcoach-0dad9ca0117c"
         },
         {
           "path": "_internal/simcoach/livery/atlas_lmu.json",
           "sha256": "d1188987149a160dbc1b8a9db404d9ecfeb8c1a9ca94c9dd29e70222eec61cf1",
           "size": 229525,
-          "pack": "simcoach-ef1211c93567"
+          "pack": "simcoach-0dad9ca0117c"
+        },
+        {
+          "path": "_internal/simcoach/livery/fields/Template_GT3_AstonMartinVantage_2025.png",
+          "sha256": "20029050faf7467acad15d1bb2f850e681354aaa542dd91cb27c577e61c8ca9e",
+          "size": 391119,
+          "pack": "simcoach-0dad9ca0117c"
+        },
+        {
+          "path": "_internal/simcoach/livery/fields/Template_GT3_BMWM4LMGT3.png",
+          "sha256": "65f8d430e2cce6a3d5c36cd913d864963c98c175509db483abf52ae3e97f3f30",
+          "size": 419731,
+          "pack": "simcoach-0dad9ca0117c"
+        },
+        {
+          "path": "_internal/simcoach/livery/fields/Template_GT3_BMWM4LMGT3_2025.png",
+          "sha256": "46a7a33d0b8a86645160bd3ac12404af51b7c8b10429c3cc74360fefa8c4d524",
+          "size": 432526,
+          "pack": "simcoach-0dad9ca0117c"
+        },
+        {
+          "path": "_internal/simcoach/livery/fields/Template_GT3_CorvetteZ06LMGT3_2025.png",
+          "sha256": "f26ce8533206291b77d8fef4cb763e9082ecf8c83d6a588a876149633f473a93",
+          "size": 408032,
+          "pack": "simcoach-0dad9ca0117c"
+        },
+        {
+          "path": "_internal/simcoach/livery/fields/Template_GT3_Ferrari296LMGT3_2025.png",
+          "sha256": "e9c6374760c5b2d929bdda5dadf141bb86f7c63ffee083e76acad6024ee98a0a",
+          "size": 399444,
+          "pack": "simcoach-0dad9ca0117c"
+        },
+        {
+          "path": "_internal/simcoach/livery/fields/Template_GT3_Ferrari296LMGT3_EVO_2026.png",
+          "sha256": "2550d1a2d1ca39716a7f4ec65b34342eab74c17485ca5c452926134c5be0abee",
+          "size": 398555,
+          "pack": "simcoach-0dad9ca0117c"
+        },
+        {
+          "path": "_internal/simcoach/livery/fields/Template_GT3_FordMustangLMGT3_2025.png",
+          "sha256": "e38faa7d223add393d881cdb50c79926cddb68bbef1346820a68f9cab75edf7d",
+          "size": 397825,
+          "pack": "simcoach-0dad9ca0117c"
+        },
+        {
+          "path": "_internal/simcoach/livery/fields/Template_GT3_FordMustang_EVO_LMGT3.png",
+          "sha256": "5914d616cd4bbdc1f47a1805c97c99fc9444561b0e5501101840340169fed8de",
+          "size": 408842,
+          "pack": "simcoach-0dad9ca0117c"
+        },
+        {
+          "path": "_internal/simcoach/livery/fields/Template_GT3_LamborghiniHuracan.png",
+          "sha256": "87e88595ae11e9436ad7d3b2c76066c859bc74c891bbeb52b9d2397f24736242",
+          "size": 392615,
+          "pack": "simcoach-0dad9ca0117c"
+        },
+        {
+          "path": "_internal/simcoach/livery/fields/Template_GT3_LexusRCF_2025.png",
+          "sha256": "ac87d831d6821178dd1c31c50ffb1b6a44ff94d29dc04d57daad5d2919af09fe",
+          "size": 388095,
+          "pack": "simcoach-0dad9ca0117c"
+        },
+        {
+          "path": "_internal/simcoach/livery/fields/Template_GT3_McLaren720EVO_2025.png",
+          "sha256": "aa072186af35e779875aed3c224f9b817acfdd18e18df0a763f2f829f163d5ee",
+          "size": 389329,
+          "pack": "simcoach-0dad9ca0117c"
+        },
+        {
+          "path": "_internal/simcoach/livery/fields/Template_GT3_MercedesAMG_2025.png",
+          "sha256": "6da7547f62b8395130c55ef2a7aaa9ca77bf234b3aea9bb72888a44a5cfec100",
+          "size": 342940,
+          "pack": "simcoach-0dad9ca0117c"
+        },
+        {
+          "path": "_internal/simcoach/livery/fields/Template_GT3_Porsche911LMGT3R_2025.png",
+          "sha256": "b1055b0080730bce6edaff7be1505b04c55019ff78be1e511ef0a7289512033a",
+          "size": 351962,
+          "pack": "simcoach-0dad9ca0117c"
+        },
+        {
+          "path": "_internal/simcoach/livery/fields/Template_GT3_Porsche911LMGT3R_2026.png",
+          "sha256": "23896d8e819b74ed331c1a7461ef70b7afae65f898ef9197b724ea41449f0fb4",
+          "size": 355388,
+          "pack": "simcoach-0dad9ca0117c"
+        },
+        {
+          "path": "_internal/simcoach/livery/fields/Template_GTE_AstonMartinVantage.png",
+          "sha256": "27a77e475bfd059608a259b7dec5ad247da09002549e002fe3a79204b7dd19d0",
+          "size": 330599,
+          "pack": "simcoach-0dad9ca0117c"
+        },
+        {
+          "path": "_internal/simcoach/livery/fields/Template_GTE_CorvetteC8R.png",
+          "sha256": "4bfc320ca81ab61b9fadd507c9aab9ef39978eadf20645b4faf8d1caa7b152e2",
+          "size": 364646,
+          "pack": "simcoach-0dad9ca0117c"
+        },
+        {
+          "path": "_internal/simcoach/livery/fields/Template_GTE_Ferrari488.png",
+          "sha256": "5923e85fad119ace7f4d25d4924a66f03ded6c10f70c62b5b40eeb6edd14d09e",
+          "size": 391955,
+          "pack": "simcoach-0dad9ca0117c"
+        },
+        {
+          "path": "_internal/simcoach/livery/fields/Template_GTE_PorscheRSR.png",
+          "sha256": "6d50247482eb21b147f23c43ac4f1381311022c4d8d9df6933aa2a7b3f049b30",
+          "size": 371330,
+          "pack": "simcoach-0dad9ca0117c"
         },
         {
           "path": "_internal/simcoach/livery/fields/Template_HYPER_AlpineA424.png",
           "sha256": "7b56959a6dcfb19a9bfd4a2ed8ab95f3495b50524000dff24404f04baed22ce5",
           "size": 414395,
-          "pack": "simcoach-ef1211c93567"
+          "pack": "simcoach-0dad9ca0117c"
         },
         {
           "path": "_internal/simcoach/livery/fields/Template_HYPER_AlpineA424_2026.png",
           "sha256": "6bffe85b2614784ea6025f8dd77e1b9f771d073c0afd751797dead6c84f2a1ff",
           "size": 412994,
-          "pack": "simcoach-ef1211c93567"
+          "pack": "simcoach-0dad9ca0117c"
         },
         {
           "path": "_internal/simcoach/livery/fields/Template_HYPER_AstonMartinValkyrie.png",
           "sha256": "7b87f2637a6709ca4582b9e283991337df6d9d4da54e8b2152c5247b8db0ff92",
           "size": 400131,
-          "pack": "simcoach-ef1211c93567"
+          "pack": "simcoach-0dad9ca0117c"
         },
         {
           "path": "_internal/simcoach/livery/fields/Template_HYPER_BMWMHybrid.png",
           "sha256": "cc70a1d8fd4fc44bdaadfc7c1669304c959cd358ff438f60c78df44bd304f8d2",
           "size": 414099,
-          "pack": "simcoach-ef1211c93567"
+          "pack": "simcoach-0dad9ca0117c"
         },
         {
           "path": "_internal/simcoach/livery/fields/Template_HYPER_BMWMHybrid_EVO.png",
           "sha256": "207e146865e1c61d042818cf91fc980231792af619d18ba25c0082782ce601c6",
           "size": 410619,
-          "pack": "simcoach-ef1211c93567"
+          "pack": "simcoach-0dad9ca0117c"
         },
         {
           "path": "_internal/simcoach/livery/fields/Template_HYPER_CadillacVSeries.png",
           "sha256": "dceb7c57097ff9e8783e826b65924586439e595462b82e2813b2b5ba2d7cc704",
           "size": 432124,
-          "pack": "simcoach-ef1211c93567"
+          "pack": "simcoach-0dad9ca0117c"
         },
         {
           "path": "_internal/simcoach/livery/fields/Template_HYPER_CadillacVSeries_EVO_2026.png",
           "sha256": "1400180c8e75f3658a86886cef2069c5f047360af88dc8e58a55981182be3652",
           "size": 426650,
-          "pack": "simcoach-ef1211c93567"
+          "pack": "simcoach-0dad9ca0117c"
         },
         {
           "path": "_internal/simcoach/livery/fields/Template_HYPER_Ferrari499P_2025.png",
           "sha256": "4cd7ec09e9dacaaac091ec2790c9ab7d2eb84ca78c4c61c7764af0a697e96736",
           "size": 404616,
-          "pack": "simcoach-ef1211c93567"
+          "pack": "simcoach-0dad9ca0117c"
         },
         {
           "path": "_internal/simcoach/livery/fields/Template_HYPER_GenesisGMR001.png",
           "sha256": "9e8ab5ef18f80c31b4cb65de008e7afaf1df7ce2f9ba33c890816f2655c61f2c",
           "size": 406359,
-          "pack": "simcoach-ef1211c93567"
+          "pack": "simcoach-0dad9ca0117c"
         },
         {
           "path": "_internal/simcoach/livery/fields/Template_HYPER_GlickenhausSCG007.png",
           "sha256": "1b34756ea0d72af2adba760bade397872039bcb57d3906edd5a89cc6e4a44dcf",
           "size": 428439,
-          "pack": "simcoach-ef1211c93567"
+          "pack": "simcoach-0dad9ca0117c"
         },
         {
           "path": "_internal/simcoach/livery/fields/Template_HYPER_IsottaFraschiniTipo6.png",
           "sha256": "7936dae7fb775ee94a87d4668efa0b0deb378c2bb5f1d6e42890b729e4e7335b",
           "size": 407141,
-          "pack": "simcoach-ef1211c93567"
+          "pack": "simcoach-0dad9ca0117c"
         },
         {
           "path": "_internal/simcoach/livery/fields/Template_HYPER_LamborghiniSC63.png",
           "sha256": "af1c630431803245d444237cc36c63bc2a88d20e7994394096c41f9f8d492e31",
           "size": 404018,
-          "pack": "simcoach-ef1211c93567"
+          "pack": "simcoach-0dad9ca0117c"
         },
         {
           "path": "_internal/simcoach/livery/fields/Template_HYPER_Peugeot9x8_2023.png",
           "sha256": "4b1dd56312b1dfdabe521697b61b71ad1af101a8180b1f484e573d2916cc1533",
           "size": 370578,
-          "pack": "simcoach-ef1211c93567"
+          "pack": "simcoach-0dad9ca0117c"
         },
         {
           "path": "_internal/simcoach/livery/fields/Template_HYPER_Peugeot9x8_2024.png",
           "sha256": "0ab3fd88b788c04f91a76dfd3858799744ae448529c61dba607bce8cf56b5d15",
           "size": 427483,
-          "pack": "simcoach-ef1211c93567"
+          "pack": "simcoach-0dad9ca0117c"
         },
         {
           "path": "_internal/simcoach/livery/fields/Template_HYPER_Peugeot9x8_2026.png",
           "sha256": "8b43e923847f2660ad78f67a445a1909849315975d39a2fa10308220512114c3",
           "size": 418793,
-          "pack": "simcoach-ef1211c93567"
+          "pack": "simcoach-0dad9ca0117c"
         },
         {
           "path": "_internal/simcoach/livery/fields/Template_HYPER_Porsche963.png",
           "sha256": "9c7e970ba23e31a2262f3003371d9970211f6faf69d3a86e1049787071a9b92a",
           "size": 397673,
-          "pack": "simcoach-ef1211c93567"
+          "pack": "simcoach-0dad9ca0117c"
         },
         {
           "path": "_internal/simcoach/livery/fields/Template_HYPER_ToyotaGR010.png",
           "sha256": "61c2f2248377bc91d8eab92a758cdb6fecc432032b96daeb90a7f1f9b61eeebf",
           "size": 401245,
-          "pack": "simcoach-ef1211c93567"
+          "pack": "simcoach-0dad9ca0117c"
         },
         {
           "path": "_internal/simcoach/livery/fields/Template_HYPER_ToyotaTR010_2026.png",
           "sha256": "a001c1186b27d32c034f232363b4fe8f1cdb33d826de4196ea77a70e078d91ca",
           "size": 404665,
-          "pack": "simcoach-ef1211c93567"
+          "pack": "simcoach-0dad9ca0117c"
         },
         {
           "path": "_internal/simcoach/livery/fields/Template_HYPER_Vanwall680.png",
           "sha256": "99996d3237060151110651bf883973e14990343605bc49153d1564878161c883",
           "size": 423423,
-          "pack": "simcoach-ef1211c93567"
+          "pack": "simcoach-0dad9ca0117c"
+        },
+        {
+          "path": "_internal/simcoach/livery/fields/Template_IC_CamaroZL1_2023.png",
+          "sha256": "6bf22d60246a0cf56b7f5ece65469aa3436a14b1aa6e4d0504da03948fd4b5b1",
+          "size": 329703,
+          "pack": "simcoach-0dad9ca0117c"
+        },
+        {
+          "path": "_internal/simcoach/livery/fields/Template_LMP2_Oreca07.png",
+          "sha256": "da61fccd07c93731530294206e32a1226c882c6a8dae01fd9d22ace21728d971",
+          "size": 393447,
+          "pack": "simcoach-0dad9ca0117c"
+        },
+        {
+          "path": "_internal/simcoach/livery/fields/Template_LMP2_Oreca07_2025.png",
+          "sha256": "fb8d21f5d1f5e440de62ef62a7c090abb1edc756ae391d83f413cab5d4311395",
+          "size": 395497,
+          "pack": "simcoach-0dad9ca0117c"
         },
         {
           "path": "_internal/simcoach/livery/fields/Template_LMP2_Oreca07_ELMS_2025.png",
           "sha256": "bdd275994d2315cfdcea8699a79f0456c8e4d8531c28da8454459823ec6ca0a9",
           "size": 410301,
-          "pack": "simcoach-ef1211c93567"
+          "pack": "simcoach-0dad9ca0117c"
+        },
+        {
+          "path": "_internal/simcoach/livery/fields/Template_LMP3_ADESS_AD25.png",
+          "sha256": "e4e2cdb7fdbede2dbeae687b883a9cb17e9e37d14cdaa34a25d17e0a6a75b449",
+          "size": 416250,
+          "pack": "simcoach-0dad9ca0117c"
+        },
+        {
+          "path": "_internal/simcoach/livery/fields/Template_LMP3_Duqueine_D09.png",
+          "sha256": "e9f9fa35eaaf5ba37fce466657947839573ed3bab936ba0b8adac7cd190ff6eb",
+          "size": 427334,
+          "pack": "simcoach-0dad9ca0117c"
+        },
+        {
+          "path": "_internal/simcoach/livery/fields/Template_LMP3_Ginetta_G61Evo.png",
+          "sha256": "658fe5ef26ae7a5cc3f6c27b3cea9f98ed03986c8ecef02689a6441ab353b9bd",
+          "size": 409492,
+          "pack": "simcoach-0dad9ca0117c"
+        },
+        {
+          "path": "_internal/simcoach/livery/fields/Template_LMP3_Ligier_JSP325.png",
+          "sha256": "d5a46bd745a8243f97ab621e931abc612ee8097243dd98e8578f0a4db7760000",
+          "size": 385971,
+          "pack": "simcoach-0dad9ca0117c"
         },
         {
           "path": "_internal/simcoach/livery/fields/index.json",
-          "sha256": "076cbedd6ca09946e3f7595b8877250e44183cbed93a5f627b3189ef14b124f1",
-          "size": 4346,
-          "pack": "simcoach-ef1211c93567"
+          "sha256": "78ff4b0cf6cfec0b209d7363e9468fef77f4a6950dcad66a1bd9f4fad88e105f",
+          "size": 13319,
+          "pack": "simcoach-0dad9ca0117c"
+        },
+        {
+          "path": "_internal/simcoach/livery/fields/trous.npz",
+          "sha256": "dbfaf544e9c80d356ded0b3bc7a01c05059fb2bcd5e9a3875ca9ec2b0ec1721d",
+          "size": 23900,
+          "pack": "simcoach-0dad9ca0117c"
         },
         {
           "path": "_internal/simcoach/livery/fonts/OFL.txt",
           "sha256": "f2665d4718b452b3818a877191355ac884a6b9b419d35408fe7ee487e9e8f30f",
           "size": 4386,
-          "pack": "simcoach-ef1211c93567"
+          "pack": "simcoach-0dad9ca0117c"
         },
         {
           "path": "_internal/simcoach/livery/fonts/barlowcond-blackitalic.ttf",
           "sha256": "e1ed5d7e50c6a4498454d40509ce2362384a2c7870df3418fdbd010f81dffad3",
           "size": 112592,
-          "pack": "simcoach-ef1211c93567"
+          "pack": "simcoach-0dad9ca0117c"
         },
         {
           "path": "_internal/simcoach/livery/fonts/barlowcond-bold.ttf",
           "sha256": "e476562ec9c1e16cf16475895b511f08c804f438cc9a9f80a44ea50a0eeb5b65",
           "size": 109912,
-          "pack": "simcoach-ef1211c93567"
+          "pack": "simcoach-0dad9ca0117c"
         },
         {
           "path": "_internal/simcoach/livery/fonts/barlowcond-bolditalic.ttf",
           "sha256": "d8694f65cd70c3e5e600ead37657aab0adb5f63b275d0c1f6f4a7046de222145",
           "size": 112196,
-          "pack": "simcoach-ef1211c93567"
+          "pack": "simcoach-0dad9ca0117c"
         },
         {
           "path": "_internal/simcoach/livery/fonts/bebasneue.ttf",
           "sha256": "08e4623805102d819f58601e46e345648846075e363b2ceb23313c2d1c83ec73",
           "size": 61400,
-          "pack": "simcoach-ef1211c93567"
+          "pack": "simcoach-0dad9ca0117c"
         },
         {
           "path": "_internal/simcoach/livery/fonts/chakrapetch-bold.ttf",
           "sha256": "65fbf76d95651697275e19db4d717c0e95a789ddd3476478b05292104db278a0",
           "size": 78384,
-          "pack": "simcoach-ef1211c93567"
+          "pack": "simcoach-0dad9ca0117c"
         },
         {
           "path": "_internal/simcoach/livery/fonts/chakrapetch-bolditalic.ttf",
           "sha256": "bf012ce1894ffcf7d32d3e6548b90df7c40f30161b5cc295eb54ff61c21fab19",
           "size": 80828,
-          "pack": "simcoach-ef1211c93567"
+          "pack": "simcoach-0dad9ca0117c"
         },
         {
           "path": "_internal/simcoach/livery/fonts/exo2-italic.ttf",
           "sha256": "bad568cea9ed23d6ae4aea41ad3f7747752952aabdd85d7f01474af392a21b32",
           "size": 302556,
-          "pack": "simcoach-ef1211c93567"
+          "pack": "simcoach-0dad9ca0117c"
         },
         {
           "path": "_internal/simcoach/livery/fonts/exo2.ttf",
           "sha256": "205a448676a2586f9c57c25f3d5c58ca8db7e6cf5edf7506783a010c6fe2bfb5",
           "size": 303940,
-          "pack": "simcoach-ef1211c93567"
+          "pack": "simcoach-0dad9ca0117c"
         },
         {
           "path": "_internal/simcoach/livery/fonts/michroma.ttf",
           "sha256": "b62301163788bc5b7f8fcac0b74b184e34e1827e577b499ecb724da065098f87",
           "size": 64344,
-          "pack": "simcoach-ef1211c93567"
+          "pack": "simcoach-0dad9ca0117c"
         },
         {
           "path": "_internal/simcoach/livery/fonts/orbitron.ttf",
           "sha256": "f42db2dd16e642258e35782916eceb1dcdbea06fb958d77ad71dc5963587e8fd",
           "size": 38576,
-          "pack": "simcoach-ef1211c93567"
+          "pack": "simcoach-0dad9ca0117c"
         },
         {
           "path": "_internal/simcoach/livery/fonts/racingsansone.ttf",
           "sha256": "8b5cada83e3e4692f624f1b583a069b34e457e07a4210ceddbb1133b3383673e",
           "size": 145796,
-          "pack": "simcoach-ef1211c93567"
+          "pack": "simcoach-0dad9ca0117c"
         },
         {
           "path": "_internal/simcoach/livery/fonts/rajdhani-bold.ttf",
           "sha256": "691470dd3286a14e9677940d0bf75796179841ba5215cbda1a2c8910a3226afd",
           "size": 400680,
-          "pack": "simcoach-ef1211c93567"
+          "pack": "simcoach-0dad9ca0117c"
         },
         {
           "path": "_internal/simcoach/livery/fonts/russoone.ttf",
           "sha256": "bc0abcc660bd8b7ad3000ecb2898a27c58a29a50f7ec81652fa12e75148d09df",
           "size": 39124,
-          "pack": "simcoach-ef1211c93567"
+          "pack": "simcoach-0dad9ca0117c"
         },
         {
           "path": "_internal/simcoach/livery/fonts/saira-italic.ttf",
           "sha256": "965972c2543b72948aedb55fae36e23175661d0f9d2d8d7f14a1009e466912f8",
           "size": 534712,
-          "pack": "simcoach-ef1211c93567"
+          "pack": "simcoach-0dad9ca0117c"
         },
         {
           "path": "_internal/simcoach/livery/fonts/saira.ttf",
           "sha256": "9d050fc5a01c85f74c4257c207d50b55d1e40c37308c642f974a2c5003231dde",
           "size": 483700,
-          "pack": "simcoach-ef1211c93567"
+          "pack": "simcoach-0dad9ca0117c"
         },
         {
           "path": "_internal/simcoach/livery/fonts/teko.ttf",
           "sha256": "d1321889f262bbbff632e7976349853399cd097b6f382d4b19790c915c13c1ae",
           "size": 292108,
-          "pack": "simcoach-ef1211c93567"
+          "pack": "simcoach-0dad9ca0117c"
         },
         {
           "path": "_internal/simcoach/livery/fonts/titillium-black.ttf",
           "sha256": "6e064771c29aee4c79c9aebbd560db79faa71f4c1944ea27f12d82be8a04b1cb",
           "size": 49328,
-          "pack": "simcoach-ef1211c93567"
+          "pack": "simcoach-0dad9ca0117c"
         },
         {
           "path": "_internal/simcoach/livery/fonts/titillium-bold.ttf",
           "sha256": "e2e8e1812041e2c5868f1d03ac24994312052c5381cca2e80748f08cb7e13093",
           "size": 59884,
-          "pack": "simcoach-ef1211c93567"
+          "pack": "simcoach-0dad9ca0117c"
         },
         {
           "path": "_internal/simcoach/livery/fonts/titillium-bolditalic.ttf",
           "sha256": "744068ee0f1623c61567b0981d51c49edba012d74c5ba73076847c0143284a25",
           "size": 69772,
-          "pack": "simcoach-ef1211c93567"
+          "pack": "simcoach-0dad9ca0117c"
         },
         {
           "path": "_internal/simcoach/livery/inspiration.json",
           "sha256": "cf8dc1faa9063d6200d31457530cd4378953ff96f2890f1710218efc21c12445",
           "size": 2487408,
-          "pack": "simcoach-ef1211c93567"
+          "pack": "simcoach-0dad9ca0117c"
         },
         {
           "path": "_internal/simcoach/reference_times.json",
           "sha256": "fad8c508972a00d15a0bc4d2f6e4bcdc7ffc8446eca580f9c724a7b03e402365",
           "size": 68870,
-          "pack": "simcoach-ef1211c93567"
+          "pack": "simcoach-0dad9ca0117c"
         },
         {
           "path": "_internal/simcoach/reperes_pistes.json",
           "sha256": "ac90b253b2d6945279d3080e0e2b6606b260d8b3865c19379a815a719701420f",
           "size": 877,
-          "pack": "simcoach-ef1211c93567"
+          "pack": "simcoach-0dad9ca0117c"
         },
         {
           "path": "_internal/simcoach/ui/cars_svg.js",
           "sha256": "4b3d3b68d401922a6c2ca3fa48f4293bf2f32044b7f10210393107e9efbd5493",
           "size": 88045,
-          "pack": "simcoach-ef1211c93567"
+          "pack": "simcoach-0dad9ca0117c"
         },
         {
           "path": "_internal/simcoach/ui/dashboard.css",
           "sha256": "69a7662affa789cd6169f4fa6f5284e7face4b5345b1ac5fc44e0c011ea1239a",
           "size": 77241,
-          "pack": "simcoach-ef1211c93567"
+          "pack": "simcoach-0dad9ca0117c"
         },
         {
           "path": "_internal/simcoach/ui/dashboard.html",
           "sha256": "ac9706c4cce01eac0372097305b8bc5b765d0fe8630d26e2159a150981d82a56",
           "size": 50184,
-          "pack": "simcoach-ef1211c93567"
+          "pack": "simcoach-0dad9ca0117c"
         },
         {
           "path": "_internal/simcoach/ui/dashboard/01_base.js",
           "sha256": "f50ffbbe9f00b20e745518316ed0198a8496dd923bf65562247d401dd372335c",
           "size": 25168,
-          "pack": "simcoach-ef1211c93567"
+          "pack": "simcoach-0dad9ca0117c"
         },
         {
           "path": "_internal/simcoach/ui/dashboard/02_carte.js",
           "sha256": "9e34a64c3591c254312d8e9519a39393dca292436e990583490ea2a49c569b65",
           "size": 22381,
-          "pack": "simcoach-ef1211c93567"
+          "pack": "simcoach-0dad9ca0117c"
         },
         {
           "path": "_internal/simcoach/ui/dashboard/03_direct_tour.js",
           "sha256": "64ef065419703086cb0e806767a9274822f8e6f12fe873d98840dd7938083310",
           "size": 23007,
-          "pack": "simcoach-ef1211c93567"
+          "pack": "simcoach-0dad9ca0117c"
         },
         {
           "path": "_internal/simcoach/ui/dashboard/04_virages.js",
           "sha256": "8924580fbdd22c7230c8374bf5d26c4122ddcce5c33394ba62e56816c428e746",
           "size": 15647,
-          "pack": "simcoach-ef1211c93567"
+          "pack": "simcoach-0dad9ca0117c"
         },
         {
           "path": "_internal/simcoach/ui/dashboard/05_target.js",
           "sha256": "df9eb62abed2eabb637d20f47e915e8613ba45a64140055d987a68ce2e040f1f",
           "size": 20084,
-          "pack": "simcoach-ef1211c93567"
+          "pack": "simcoach-0dad9ca0117c"
         },
         {
           "path": "_internal/simcoach/ui/dashboard/06_rythme_setup.js",
           "sha256": "48b541fb3fd3a4d17cc6bbf0ff3ba7b743e9d9484b0c409133e37686a185629d",
           "size": 26088,
-          "pack": "simcoach-ef1211c93567"
+          "pack": "simcoach-0dad9ca0117c"
         },
         {
           "path": "_internal/simcoach/ui/dashboard/07_comparer.js",
           "sha256": "9fa9f76e3b18579bd852307f93c5b810aa8c575a3a1df69eeda196b1a0ba1855",
           "size": 6051,
-          "pack": "simcoach-ef1211c93567"
+          "pack": "simcoach-0dad9ca0117c"
         },
         {
           "path": "_internal/simcoach/ui/dashboard/08_bilan_affichage.js",
           "sha256": "5edaff40477a6e1c1f1c901d7adc6bda6ed6fdd58793f2de5cb75a5de4da559a",
           "size": 15528,
-          "pack": "simcoach-ef1211c93567"
+          "pack": "simcoach-0dad9ca0117c"
         },
         {
           "path": "_internal/simcoach/ui/dashboard/09_jeff.js",
           "sha256": "a5d91fda738b40dbd447e6ecfb2ed8f696f200efa74e511a5202c0b64c48884d",
           "size": 22498,
-          "pack": "simcoach-ef1211c93567"
+          "pack": "simcoach-0dad9ca0117c"
         },
         {
           "path": "_internal/simcoach/ui/dashboard/10_assistant_aide.js",
           "sha256": "acf204e8b922637a2c68543eff49914fca538b0b82a02e30e66e4e0e3fcbedfe",
           "size": 22556,
-          "pack": "simcoach-ef1211c93567"
+          "pack": "simcoach-0dad9ca0117c"
         },
         {
           "path": "_internal/simcoach/ui/dashboard/11_boucle.js",
           "sha256": "157811f5e9c4ce06b4ed7a486ddebdf04cc4d8bf0d2ea1c329de9f134a76b6ec",
           "size": 5714,
-          "pack": "simcoach-ef1211c93567"
+          "pack": "simcoach-0dad9ca0117c"
         },
         {
           "path": "_internal/simcoach/ui/dashboard/12_progres_revoir.js",
           "sha256": "24f6d304990026c2acce133ed9357e850a2140f00403a3aab7c6ab051b1ec5a0",
           "size": 12151,
-          "pack": "simcoach-ef1211c93567"
+          "pack": "simcoach-0dad9ca0117c"
         },
         {
           "path": "_internal/simcoach/ui/dashboard/13_coach047.js",
           "sha256": "1f23d679a1bcb01cfb8cbd9015c6690e2602562515d747e41318703d94f18461",
           "size": 14009,
-          "pack": "simcoach-ef1211c93567"
+          "pack": "simcoach-0dad9ca0117c"
         },
         {
           "path": "_internal/simcoach/ui/dashboard/14_communaute.js",
           "sha256": "5574f668e5c283435b924ae95c8083e5e87bb8cb5f768d78c3f67276f90411aa",
           "size": 4291,
-          "pack": "simcoach-ef1211c93567"
+          "pack": "simcoach-0dad9ca0117c"
         },
         {
           "path": "_internal/simcoach/ui/dashboard/15_palette.js",
           "sha256": "537d3f93dd1ac3e91c842aa4b87a31f84ccd60f4627dce8881d02622e3e656e3",
           "size": 10097,
-          "pack": "simcoach-ef1211c93567"
+          "pack": "simcoach-0dad9ca0117c"
         },
         {
           "path": "_internal/simcoach/ui/dashboard/16_mouvement.js",
           "sha256": "28b0ae536b8ed5586f9b6389dd321e37ac36f204cb0b1017390028f843d3b9fd",
           "size": 4199,
-          "pack": "simcoach-ef1211c93567"
+          "pack": "simcoach-0dad9ca0117c"
         },
         {
           "path": "_internal/simcoach/ui/icons/icon-128.png",
           "sha256": "c35cd8fd123d0dce35728e7254a0471be70fabfc8f96eb34f7120d20927efe50",
           "size": 22381,
-          "pack": "simcoach-ef1211c93567"
+          "pack": "simcoach-0dad9ca0117c"
         },
         {
           "path": "_internal/simcoach/ui/icons/icon-512.png",
           "sha256": "4e6886a79c800051195a5153c29541565e316a98bf7c75b7de7e85741ed667df",
           "size": 168076,
-          "pack": "simcoach-ef1211c93567"
+          "pack": "simcoach-0dad9ca0117c"
         },
         {
           "path": "_internal/simcoach/ui/icons/logo.svg",
           "sha256": "b4938973c121afa0aff09af9d7c6e7c60cf59d737a3acf42819d5a091445d44a",
           "size": 10131,
-          "pack": "simcoach-ef1211c93567"
+          "pack": "simcoach-0dad9ca0117c"
         },
         {
           "path": "_internal/simcoach/ui/identite.css",
           "sha256": "583a4cf81cc533add64eea26e99f890b2f80dd97f9cebdb5012229cbbdef615a",
           "size": 33669,
-          "pack": "simcoach-ef1211c93567"
+          "pack": "simcoach-0dad9ca0117c"
         },
         {
           "path": "_internal/simcoach/ui/ing.css",
           "sha256": "1ccced32ad03fac52742eb0a547aac7265b7acd2fd320a8d39751e83d518c81f",
           "size": 2263,
-          "pack": "simcoach-ef1211c93567"
+          "pack": "simcoach-0dad9ca0117c"
         },
         {
           "path": "_internal/simcoach/ui/ing_tab.js",
           "sha256": "effea55a6356baae644ba3db834413879107b8d3bc07e0effb5ac9f0dfcfcee8",
           "size": 15950,
-          "pack": "simcoach-ef1211c93567"
+          "pack": "simcoach-0dad9ca0117c"
         },
         {
           "path": "_internal/simcoach/ui/livree.css",
           "sha256": "1524facd646825cdb40c7f0994436be3c75860477b4a5baad99934f944386372",
           "size": 11723,
-          "pack": "simcoach-ef1211c93567"
+          "pack": "simcoach-0dad9ca0117c"
         },
         {
           "path": "_internal/simcoach/ui/livree_plus.js",
           "sha256": "9a7f63bda74b2fca97a3cebcf8dc5d1fda247f991c32d6fe38497505ce37b23d",
           "size": 48168,
-          "pack": "simcoach-ef1211c93567"
+          "pack": "simcoach-0dad9ca0117c"
         },
         {
           "path": "_internal/simcoach/ui/livree_tab.js",
-          "sha256": "c7a2397e4b87f594e0b26dbb46984d7ca22acb93d173a8f9a81c30bdd332ad86",
-          "size": 146959,
-          "pack": "simcoach-ef1211c93567"
+          "sha256": "d98ed9dba75bb51dff384527ff7067d897d7a59047929a98d3f5f2b1f446a8c3",
+          "size": 150953,
+          "pack": "simcoach-0dad9ca0117c"
         },
         {
           "path": "_internal/simcoach/ui/marque.css",
           "sha256": "7f5618ea970244a961d317ceb60dbe38544bbef098036104db6914b8d88d256f",
           "size": 3252,
-          "pack": "simcoach-ef1211c93567"
+          "pack": "simcoach-0dad9ca0117c"
         },
         {
           "path": "_internal/simcoach/ui/overlay.html",
           "sha256": "ae711024558773f1a757a20a28a7ac466e7c90d4340b43e67e19cb2f791970e6",
           "size": 55451,
-          "pack": "simcoach-ef1211c93567"
+          "pack": "simcoach-0dad9ca0117c"
         },
         {
           "path": "_internal/simcoach/ui/palette.css",
           "sha256": "7d4f28a5bf9628df62aa4f18ae5b7135064c0baa3b8aff67077ad9aa08260f5c",
           "size": 3728,
-          "pack": "simcoach-ef1211c93567"
+          "pack": "simcoach-0dad9ca0117c"
         },
         {
           "path": "_internal/simcoach/ui/pilote.html",
           "sha256": "ec87968f15cc3d4eb41a08b773ff4360e188b40f5b969070aeb3ff406ddef064",
           "size": 8006,
-          "pack": "simcoach-ef1211c93567"
+          "pack": "simcoach-0dad9ca0117c"
         },
         {
           "path": "_internal/simcoach/ui/repere.css",
           "sha256": "40facec8ab1b0a2eea16172c3706749305c05da8a7e17c74ed70901b266bde54",
           "size": 2307,
-          "pack": "simcoach-ef1211c93567"
+          "pack": "simcoach-0dad9ca0117c"
         },
         {
           "path": "_internal/simcoach/ui/repere.js",
           "sha256": "34ddb6e1b9caa083da99b766ee3763b0a5d10b7ea941460aea0cb00e7b8c2c16",
           "size": 10106,
-          "pack": "simcoach-ef1211c93567"
+          "pack": "simcoach-0dad9ca0117c"
         },
         {
           "path": "_internal/simcoach/ui/setup_tab.js",
           "sha256": "a667fa86c94c96ec6c3ed9180d939c4652ce3df125a696986142f764ce7df6d5",
           "size": 48850,
-          "pack": "simcoach-ef1211c93567"
+          "pack": "simcoach-0dad9ca0117c"
         },
         {
           "path": "_internal/_sounddevice_data/portaudio-binaries/.github/dependabot.yml",
@@ -6379,9 +6535,9 @@
         },
         {
           "path": "_internal/base_library.zip",
-          "sha256": "8a08113686d072f0fabc6c29079be605bed443a389235f761d922bcc608963e6",
+          "sha256": "28c1bd09be473566bc8e09b9d2ddf146471f2f678fa5d8a8d2ce80bae62a60dc",
           "size": 1396401,
-          "pack": "stdlib-9dc11de22388"
+          "pack": "stdlib-8b67f7c7155a"
         },
         {
           "path": "_internal/tokenizers-0.23.3.dist-info/INSTALLER",
@@ -6616,10 +6772,10 @@
           "sha256": "6d202e886a1b030c10f1beb06f1d133f99dca4a6b172e5c05e86d692c9d0a1dd",
           "size": 2515137
         },
-        "fenetre-96446a93547d": {
-          "url": "https://github.com/SimCoachDev/simcoach-releases/releases/download/v0.58.2-test.202612191445/SimCoach-pack-fenetre-96446a93547d.zip",
-          "sha256": "021b12393f3049b0223924c93f83f6e0627d6bdec68d97e687091adcb5c504e7",
-          "size": 2094230
+        "fenetre-010b58f153c0": {
+          "url": "https://github.com/SimCoachDev/simcoach-releases/releases/download/v0.60.0-test.202612202335/SimCoach-pack-fenetre-010b58f153c0.zip",
+          "sha256": "040d3b683cfa8e818e146467dfe0f34fb5839df40e420370008dc9ffaab5395c",
+          "size": 2094226
         },
         "hf_xet-bdcd22cb5416": {
           "url": "https://github.com/SimCoachDev/simcoach-releases/releases/download/v0.49.0-test.202612082006/SimCoach-pack-hf_xet-bdcd22cb5416.zip",
@@ -6631,10 +6787,10 @@
           "sha256": "d33d43a423b147b8dbe4c8c367b2ed8cd665aa08f3858fa95bb4a082f99254ee",
           "size": 28305790
         },
-        "moteur-2aaf8eb7c3f5": {
-          "url": "https://github.com/SimCoachDev/simcoach-releases/releases/download/v0.58.2-test.202612191445/SimCoach-pack-moteur-2aaf8eb7c3f5.zip",
-          "sha256": "086deb8c78e73c8014054108b47f215cfc515044e14fdcaf9b9eaaaa9a18d874",
-          "size": 22829258
+        "moteur-679f6021cc4b": {
+          "url": "https://github.com/SimCoachDev/simcoach-releases/releases/download/v0.60.0-test.202612202335/SimCoach-pack-moteur-679f6021cc4b.zip",
+          "sha256": "ffcddd53cd74d8ce28c3e9090a83f3b71bad0d343cbd960302af649b0361802b",
+          "size": 22839057
         },
         "numpy-dac6c983cd04": {
           "url": "https://github.com/SimCoachDev/simcoach-releases/releases/download/v0.49.0-test.202612082006/SimCoach-pack-numpy-dac6c983cd04.zip",
@@ -6661,20 +6817,20 @@
           "sha256": "7beb8252173e33cd50c0901a2b2bab4c2387b5e45741c35ace048a702b01e42a",
           "size": 3411358
         },
-        "simcoach-ef1211c93567": {
-          "url": "https://github.com/SimCoachDev/simcoach-releases/releases/download/v0.58.2-test.202612191422/SimCoach-pack-simcoach-ef1211c93567.zip",
-          "sha256": "3793cfa8ebbb9e5b8c3a006cb5c64272c6e0dd812d451d728570b08e6fc1a339",
-          "size": 10788079
+        "simcoach-0dad9ca0117c": {
+          "url": "https://github.com/SimCoachDev/simcoach-releases/releases/download/v0.60.0-test.202612202335/SimCoach-pack-simcoach-0dad9ca0117c.zip",
+          "sha256": "7e622ed6d269712829186682f7f8f5486d3bf9f6fd9b180bf0b5793a1cd13642",
+          "size": 20512082
         },
         "sounddevice_data-a62d520632da": {
           "url": "https://github.com/SimCoachDev/simcoach-releases/releases/download/v0.49.0-test.202612082006/SimCoach-pack-sounddevice_data-a62d520632da.zip",
           "sha256": "9e9a1f6d2101c8753a0d957711d9cf81c1217147d29e727c9ba41676b78e621c",
           "size": 1006819
         },
-        "stdlib-9dc11de22388": {
-          "url": "https://github.com/SimCoachDev/simcoach-releases/releases/download/v0.58.2-test.202612191445/SimCoach-pack-stdlib-9dc11de22388.zip",
-          "sha256": "4da8cb51a5e1a7218df8c12731660c1788dc8af8e66a820ab00aa29031626df5",
-          "size": 426150
+        "stdlib-8b67f7c7155a": {
+          "url": "https://github.com/SimCoachDev/simcoach-releases/releases/download/v0.60.0-test.202612202335/SimCoach-pack-stdlib-8b67f7c7155a.zip",
+          "sha256": "5e926aa8205f128b3f3e33281d7a6ab1713e1ba8678f47235ebebf89995c9367",
+          "size": 426906
         },
         "tokenizers-38f70a90e9b0": {
           "url": "https://github.com/SimCoachDev/simcoach-releases/releases/download/v0.49.0-test.202612082006/SimCoach-pack-tokenizers-38f70a90e9b0.zip",
@@ -6803,13 +6959,28 @@
     }
   ],
   "notes": [
-    "Livrées LMU : vu de profil, plus aucune lettre d'un sponsor ne passe derrière un pneu (nez de la Peugeot, de la Genesis, flancs de l'Alpine…) ni sous la jupe noire de l'Oreca",
-    "Un logo de dérive reste sur la lame : plus de bout de lettre qui déborde sur le capot",
-    "Plus de liseré clair au bord des pièces sur la voiture",
-    "Une livrée ouverte pendant un enregistrement n'en écrase plus une autre",
-    "« Ouvrir un fichier » accepte plusieurs livrées d'un coup, et ne recopie plus les logos que tu as déjà"
+    "Livrées LMU : toutes les voitures du jeu sont maintenant mesurées (LMGT3, GTE, LMP3, Oreca WEC et Camaro NASCAR, en plus des Hypercars) : les bandes se suivent d'une pièce à l'autre et les logos se posent comme de vrais autocollants",
+    "Vus de côté, les sponsors restent droits : un pli de la portière ou une aile qui s'évase ne fait plus onduler ni pencher les lettres",
+    "Un sponsor ne touche plus un autocollant du jeu, même fin, et ne tombe plus sur une vitre, une grille, une poignée, un échappement ou derrière une pièce de la carrosserie",
+    "Plus de lettre en double autour des ouïes du capot (Ferrari 296)",
+    "Les ronds d'une trame restent ronds sur les parois verticales (creux des ailes arrière), pareil des deux côtés",
+    "Un logo ne part plus à l'autre bout de la voiture quand la place demandée est derrière une roue"
   ],
   "history": [
+    {
+      "version": "0.60.0",
+      "notes": [
+        "Livrées LMU : toutes les voitures du jeu sont maintenant mesurées (LMGT3, GTE, LMP3, Oreca WEC et Camaro NASCAR, en plus des Hypercars) : les bandes se suivent d'une pièce à l'autre et les logos se posent comme de vrais autocollants",
+        "Vus de côté, les sponsors restent droits : un pli de la portière ou une aile qui s'évase ne fait plus onduler ni pencher les lettres",
+        "Un sponsor ne touche plus un autocollant du jeu, même fin, et ne tombe plus sur une vitre, une grille, une poignée, un échappement ou derrière une pièce de la carrosserie",
+        "Plus de lettre en double autour des ouïes du capot (Ferrari 296)",
+        "Les ronds d'une trame restent ronds sur les parois verticales (creux des ailes arrière), pareil des deux côtés",
+        "Un logo ne part plus à l'autre bout de la voiture quand la place demandée est derrière une roue",
+        "Plus de tache noire en escalier quand les ronds d'une trame sont trop étirés : la zone prend la teinte moyenne de la trame",
+        "Ginetta et Ligier LMP3 : peinture propre devant la roue arrière et sur le bas du ponton droit, sponsors au même endroit des deux côtés",
+        "Réglages propres à chaque voiture, vérifiés dans le jeu : ce qui va à la Porsche n'est pas imposé à la Ferrari"
+      ]
+    },
     {
       "version": "0.58.2",
       "notes": [
@@ -6840,30 +7011,6 @@
         "La dérive centrale accueille un grand sponsor, à l'endroit des deux côtés, comme sur les vrais prototypes",
         "Un logo peut avoir deux versions : importe « Marque » et « Marque (sombre) », SimCoach prend celle qui ressort le mieux sur la peinture, ou ajoute une plaque si le fond est coupé en deux couleurs",
         "Le logo de ton équipe remplace son nom écrit, s'il est dans tes sponsors au même nom"
-      ]
-    },
-    {
-      "version": "0.57.1",
-      "notes": [
-        "Mise à jour : le « Quoi de neuf » n'est plus coupé. Fenêtre plus grande, texte qui défile (molette ou flèches), une page par version avec « Précédent » / « Suivant »",
-        "Tu retrouves aussi les nouveautés des versions précédentes (les deux dernières versions et leurs correctifs)",
-        "La fenêtre reste ouverte après la mise à jour pour finir de lire, jusqu'à « Fermer »"
-      ]
-    },
-    {
-      "version": "0.57.0",
-      "notes": [
-        "LIVE : le temps au tour affiché est maintenant celui du jeu, au millième, dès le passage de la ligne (avant, quelques centièmes d'écart avec LMU)",
-        "LIVE : « meilleur » montre le meilleur tour de la séance en cours (qualif, course…), et plus celui des essais ; le meilleur du week-end reste affiché dessous s'il est plus rapide",
-        "LIVE : l'écart en direct est plus précis (au millième) et c'est le même que dans l'affichage en jeu",
-        "LIVE : temps de secteur du jeu sur LMU, et limites de secteur placées au vrai passage",
-        "LIVE : le chrono tourne en continu dans la page au lieu d'avancer par à-coups ; numéro de tour du jeu ; plus de « 0:60,000 »",
-        "Setups LMU : Jeff connaît l'équilibre normal de chaque catégorie (LMP2, Hypercar, GT3…) au lieu de juger toutes les voitures comme une GT3",
-        "Setups LMU : pressions réglées d'après la température idéale des pneus du jeu, variante qualif sur l'énergie virtuelle (GT3, Hypercar)",
-        "Setups LMU : ABS lu sur la voiture et raisonné d'après le nom de la carte du jeu (Balanced, Understeer, Oversteer)",
-        "Setups Hypercar : conseils selon la voiture (LMDh, LMH hybride avant, LMH sans hybride), récupération d'énergie, moteur électrique",
-        "Setups LMU : 3e élément des prototypes (cales, amortisseurs), jeu de rapports et gomme conseillés par leur nom, pas du répartiteur appris sur ta voiture",
-        "Le rejeu d'une séance n'écrit plus jamais de setups dans le dossier du jeu"
       ]
     }
   ],
