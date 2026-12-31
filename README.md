@@ -216,6 +216,9 @@ sous-virage en sortie mesuré, sinon Jeff te dit que c'est le pilotage.
 |---|---|
 | box (je rentre ce tour) · box box (tout de suite) · stand | prévient Jeff que tu rentres |
 | pas de briefing au box | pas de point complet au stand |
+| je suis combien · quel est l'écart devant · à combien est le leader | ta place et les écarts dans ta catégorie (LMU) |
+| il reste combien · carburant · météo · dégâts · pénalité | la réponse mesurée, tout de suite |
+| si je m'arrête maintenant · je ressors où | ce que coûte l'arrêt et, sur LMU, la place où tu ressortirais |
 | essais · qualif · course | change le mode de séance (normalement détecté tout seul) |
 | silence · tais-toi · chut · reprends | coupe / rétablit la radio |
 | sois plus dur · mode sergent · sois plus cool · mode ingénieur · caractère normal | le caractère de Jeff : comment il réagit quand tu refais la même erreur |
@@ -244,13 +247,13 @@ rouvre le dernier onglet que tu y as regardé.
 
 | Espace | Onglet | Contenu |
 |---|---|---|
-| **EN PISTE** | **DIRECT** | delta en direct, tour en cours, derniers tours, pneus, freins, carburant, dernier message de Jeff |
+| **EN PISTE** | **DIRECT** | delta en direct, tour en cours, derniers tours, pneus, freins, carburant, dernier message de Jeff ; en course, carte **Ta course** (place dans ta catégorie, écarts et tendance) |
 | | **TOUR** | ton tour comparé à la référence (vitesse, frein, gaz) |
 | | **RYTHME** | régularité, tendance, carburant, stratégie |
 | **ANALYSE** | **VIRAGES** | chaque virage : écart, type, consigne, vibreurs |
 | | **MES TOURS** | deux de tes tours comparés zone par zone, carte du circuit colorée selon le temps perdu ou gagné |
 | | **RÉFÉRENCE** | ton meilleur tour contre la référence (communauté, IA, ton record), courbes superposées |
-| | **PROGRÈS** | tes séances passées : record, erreurs qui reviennent |
+| | **PROGRÈS** | tes séances passées : record, erreurs qui reviennent ; **Tes courses LMU**, lues dans les résultats officiels du jeu, même faites sans SimCoach |
 | **VOITURE** | **SETUP** | diagnostic de l'ingénieur, réglages proposés, essais de setups |
 | | **INGÉNIEUR** | enveloppe G-G, pneus, équilibre, tour théorique, télémétrie |
 | | **LIVRÉE** | atelier de livrées pour Le Mans Ultimate et ACC : Jeff dessine selon ta demande, tu retouches à la souris, export direct dans le jeu |
@@ -281,6 +284,10 @@ souris (bandes, formes, textes, numéro, motifs, images) et tu l'exportes dans l
   ambiance ou un concept (« néon Tokyo », « tempête », « samouraï »), ou une livrée autour d'un **personnage**
   (anime, jeu vidéo, film : livrée « itasha »). Jeff écrit d'abord sa direction artistique (palette, motifs,
   composition), puis dessine. *Modifier* retouche la livrée ouverte, *Critique* lui fait regarder le rendu et corriger.
+- **Vue voiture…** (LMU) : ta livrée sur la voiture en 3D, à tourner à la souris, avec la finition et la lumière de ton
+  choix ; *Enregistrer l'image* en fait un PNG. La forme est relevée dans le jeu puis lissée : les petites pièces (lames,
+  écopes, feux) sont simplifiées.
+- **Varier** : une autre version de la même livrée à chaque clic ; les pièces que tu as colorées ne changent pas.
 - **3 idées** : trois propositions différentes pour la même demande (fidèle, audacieuse, épurée) ; tu choisis sur les
   vignettes. **Peaufiner** (case à cocher) : après chaque création, Jeff relit son propre rendu et corrige ce qui
   cloche. Activé d'office avec Claude ou un fournisseur en ligne ; avec un petit modèle local, c'est plus lent et moins utile.
@@ -315,10 +322,13 @@ souris (bandes, formes, textes, numéro, motifs, images) et tu l'exportes dans l
   bouton *Zones…* pour les voir, retourner l'avant ou les côtés, ou les placer à la main (ou par l'IA).
 - **Export** : LMU → `UserData\Liveries\customskin.tga` (+ carte des matières), puis dans le jeu *Équipe → Livrées →
   Appliquer à une nouvelle voiture* et *RELOAD*. ACC → `Documents\Assetto Corsa Competizione\Customs` (livrée + fiche
-  voiture, choisis le modèle ACC dans l'onglet). Les fichiers remplacés sont d'abord copiés dans `data\livery\backups`.
+  voiture, choisis le modèle ACC dans l'onglet). Les fichiers remplacés sont d'abord copiés dans `data\livery\backups`
+  (un petit .zip par export, les 20 derniers sont gardés).
 - **À la voix** : « Jeff, fais-moi une livrée rouge et noire avec des flammes » ; il prévient quand elle est prête.
-- Une IA est nécessaire pour que Jeff dessine (voir *IA* plus bas) ; **Claude** donne de bien meilleures livrées que
-  les petits modèles locaux, surtout pour les personnages. Sans IA, l'éditeur marche à la main.
+- **Sans IA**, *Créer*, *3 idées* et les retouches simples marchent avec des mots simples : couleurs, style, pièces,
+  sponsors, numéro (« violet et noir, capot jaune, sponsors Motul et Brembo »). Pour une demande plus libre, une image à
+  imiter ou *Critique*, il faut une IA (voir *IA* plus bas) ; **Claude** donne de bien meilleures livrées que les petits
+  modèles locaux, surtout pour les personnages.
 - Réglages facultatifs dans `config.json`, rubrique `livery` : `lmu_dir` (dossier de LMU s'il n'est pas trouvé),
   `acc_customs` (dossier Customs d'ACC), `image_gen` (générateur d'illustrations, voir plus haut).
 
@@ -335,16 +345,21 @@ touchent jamais à tes données.
 - les **références** (dépôts GitHub publics) : les tours de la communauté, que SimCoach te propose avant de les
   télécharger, et pour ACC des setups publics de ta voiture, téléchargés tout seuls une fois par semaine ; rien
   de toi n'est envoyé ;
-- **ce que tu choisis de partager**, après confirmation à chaque fois : ton meilleur tour en fin de séance, un
-  setup, un rapport de problème (sans clé ni mot de passe) ;
+- **ce que tu choisis de partager**, après confirmation à chaque fois : ton meilleur tour en fin de séance et tes
+  setups (publics), un rapport de problème (dans un dépôt privé, sans clé, ni mot de passe, ni e-mail) ;
 - l'**IA en ligne**, si tu en as réglé une : tes questions et le résumé de la séance partent chez ce fournisseur.
 
 Jamais ta voix (sauf si tu choisis toi-même une transcription en ligne dans `config.json`), ni tes fichiers.
 
-**Sauvegarde** : chaque semaine, SimCoach copie tes données dans `Documents\SimCoach\Sauvegardes` (un fichier .zip,
-les 8 dernières sont gardées ; les enregistrements bruts de télémétrie n'y sont pas). Onglet **RÉGLAGES** :
-*Sauvegarder* maintenant, ou *Restaurer* une sauvegarde (faite au prochain lancement, après une copie de l'état
-actuel). Si tu changes de PC, copie ce dossier : ta clé d'IA sera à ressaisir (elle est chiffrée pour ton PC).
+**Sauvegarde** : au lancement qui suit une journée de pilotage, et au moins une fois par semaine, SimCoach copie tes
+données dans `Documents\SimCoach\Sauvegardes`. Le fichier .zip est relu avant d'être gardé. Il en reste cinq : les plus
+récentes, une d'environ une semaine et une d'environ un mois. Les enregistrements bruts de télémétrie n'y sont pas.
+Onglet **GÉNÉRAL** : *Sauvegarder* maintenant, ou *Restaurer* une sauvegarde (faite au prochain lancement, après une
+copie de l'état actuel). Si tu changes de PC, copie ce dossier : ta clé d'IA sera à ressaisir (elle est chiffrée pour
+ton PC).
+
+**Enregistrements** : SimCoach garde l'enregistrement complet de tes 20 dernières séances. Pour qu'une belle course ne
+s'efface jamais : *Garder l'enregistrement* dans le BILAN, ou *Choisir ceux à garder* dans **Mes données**.
 
 ## Dépannage
 
@@ -363,7 +378,7 @@ Le **journal de Jeff** (onglet AFFICHAGE) montre tout ce que fait le programme :
 ## IA (facultatif)
 
 Une IA peut répondre aux questions que Jeff ne connaît pas (« Jeff, question… ») et écrire le débrief de fin
-de séance. Assistant → étape **IA** : choisis le fournisseur, puis *Enregistrer* et *Tester*.
+de séance (avec une IA locale, il est rédigé une fois le jeu fermé, pour lui laisser la carte graphique). Assistant → étape **IA** : choisis le fournisseur, puis *Enregistrer* et *Tester*.
 
 - **Ollama** (gratuit, sur ton PC) : installe [Ollama](https://ollama.com), puis dans un terminal
   `ollama pull qwen2.5:7b` (ou un modèle qui tient dans ta carte graphique).
@@ -385,7 +400,7 @@ ensuite, si tu en as :
 - de supprimer tes **sauvegardes** (`Documents\SimCoach`).
 
 Les setups déjà copiés dans les dossiers des jeux ne sont pas touchés. Pour garder tes données, fais d'abord une
-sauvegarde (onglet RÉGLAGES → *Sauvegarder*). SimCoach apparaît dans la liste des applications dès qu'il a été
+sauvegarde (onglet GÉNÉRAL → *Sauvegarder*). SimCoach apparaît dans la liste des applications dès qu'il a été
 lancé une fois avec un lanceur à jour.
 
 ## Licence
